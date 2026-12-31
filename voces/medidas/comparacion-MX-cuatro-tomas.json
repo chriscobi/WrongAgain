@@ -1,0 +1,807 @@
+{
+  "method": "Local existing WeSpeaker ResNet34 + YIN. Four takes concatenated in memory in take order, no added gaps; sources unchanged. Analysis mono 16kHz.",
+  "limitations": "Cross-language/text, short references, ambience and acting affect cosines; no identity probabilities. Pooled F0 across concatenated takes.",
+  "actors": {
+    "Leo": {
+      "references": {
+        "Leo-P01": {
+          "duration_s": 1.83,
+          "active_s": 1.52,
+          "f0_hz_q25_median_q75": [
+            99.68729056893714,
+            123.0371037288447,
+            146.79393407497918
+          ],
+          "voiced_frames": 98,
+          "periodicity_median": 0.9009424448013306,
+          "spectral_centroid_hz": 421.8418631889164,
+          "spectral_tilt_log_ratio": 2.732935565990407,
+          "spectral_flatness": 0.004427052406160906
+        },
+        "Leo-P02": {
+          "duration_s": 2.24,
+          "active_s": 1.74,
+          "f0_hz_q25_median_q75": [
+            120.94226929555572,
+            128.7646650654048,
+            145.6546089988115
+          ],
+          "voiced_frames": 99,
+          "periodicity_median": 0.9382405392825603,
+          "spectral_centroid_hz": 317.0415932568351,
+          "spectral_tilt_log_ratio": 3.6076033032611514,
+          "spectral_flatness": 0.004483972885459462
+        },
+        "Leo-P04": {
+          "duration_s": 2.18,
+          "active_s": 1.25,
+          "f0_hz_q25_median_q75": [
+            110.71763259265873,
+            124.71615593463136,
+            131.9659638380641
+          ],
+          "voiced_frames": 54,
+          "periodicity_median": 0.8880817331373692,
+          "spectral_centroid_hz": 446.89223628455477,
+          "spectral_tilt_log_ratio": 2.4440555321199673,
+          "spectral_flatness": 0.008522414646287065
+        },
+        "Leo-P06": {
+          "duration_s": 0.6,
+          "active_s": 0.37,
+          "f0_hz_q25_median_q75": [
+            119.26775196390003,
+            123.76110017543755,
+            137.48415667941123
+          ],
+          "voiced_frames": 37,
+          "periodicity_median": 0.9385284036397934,
+          "spectral_centroid_hz": 216.53608454022037,
+          "spectral_tilt_log_ratio": 4.9796368678276615,
+          "spectral_flatness": 0.0017758843817543887
+        },
+        "Flow-pooled": {
+          "duration_s": 6.85,
+          "active_s": 4.82,
+          "f0_hz_q25_median_q75": [
+            115.7885287045415,
+            125.65006153909425,
+            140.39071587081918
+          ],
+          "voiced_frames": 288,
+          "periodicity_median": 0.9096494168043137,
+          "spectral_centroid_hz": 368.01717601504777,
+          "spectral_tilt_log_ratio": 3.049073217662203,
+          "spectral_flatness": 0.004938733439436805
+        },
+        "Omni-historical": {
+          "duration_s": 11.319,
+          "active_s": 4.57,
+          "f0_hz_q25_median_q75": [
+            116.19744562579305,
+            126.77409565390134,
+            140.76483701588342
+          ],
+          "voiced_frames": 289,
+          "periodicity_median": 0.9134701564908028,
+          "spectral_centroid_hz": 353.3482020782325,
+          "spectral_tilt_log_ratio": 3.3350856923908756,
+          "spectral_flatness": 0.0009167062855228467
+        },
+        "Omni-clean18s": {
+          "duration_s": 18.0,
+          "active_s": 8.03,
+          "f0_hz_q25_median_q75": [
+            107.02174340539123,
+            113.61472730332923,
+            122.75182551112944
+          ],
+          "voiced_frames": 432,
+          "periodicity_median": 0.90672542527318,
+          "spectral_centroid_hz": 380.2690612323599,
+          "spectral_tilt_log_ratio": 3.1384866056242005,
+          "spectral_flatness": 0.001722764777335851
+        },
+        "Omni-C-pooled": {
+          "duration_s": 5.44,
+          "active_s": 3.65,
+          "f0_hz_q25_median_q75": [
+            118.57728546988362,
+            128.45685309072223,
+            137.8450312418217
+          ],
+          "voiced_frames": 269,
+          "periodicity_median": 0.9161927253007889,
+          "spectral_centroid_hz": 284.3488583902497,
+          "spectral_tilt_log_ratio": 3.59794339320582,
+          "spectral_flatness": 0.0022359100081380217
+        },
+        "Omni-C-1": {
+          "duration_s": 1.75,
+          "active_s": 0.86,
+          "f0_hz_q25_median_q75": [
+            124.08328800660863,
+            128.2513838308537,
+            131.41112206235002
+          ],
+          "voiced_frames": 48,
+          "periodicity_median": 0.8905183784663677,
+          "spectral_centroid_hz": 317.2406695819334,
+          "spectral_tilt_log_ratio": 2.4518596052161614,
+          "spectral_flatness": 0.0057080968048878605
+        },
+        "Omni-C-2": {
+          "duration_s": 2.71,
+          "active_s": 2.13,
+          "f0_hz_q25_median_q75": [
+            124.29866058523706,
+            131.41497876871392,
+            139.44513541097024
+          ],
+          "voiced_frames": 167,
+          "periodicity_median": 0.9154044464230537,
+          "spectral_centroid_hz": 322.14463226675997,
+          "spectral_tilt_log_ratio": 3.538758367144454,
+          "spectral_flatness": 0.002464518966956877
+        },
+        "Omni-C-3": {
+          "duration_s": 0.98,
+          "active_s": 0.68,
+          "f0_hz_q25_median_q75": [
+            107.72295642954083,
+            115.78566682612964,
+            127.02588166227073
+          ],
+          "voiced_frames": 54,
+          "periodicity_median": 0.953137781471014,
+          "spectral_centroid_hz": 210.33655666765156,
+          "spectral_tilt_log_ratio": 5.216426563748336,
+          "spectral_flatness": 0.0009872951629306655
+        }
+      },
+      "native_c_windows_s": [
+        [
+          1.15,
+          2.9
+        ],
+        [
+          5.28,
+          7.99
+        ],
+        [
+          14.12,
+          15.1
+        ]
+      ],
+      "ranking": [
+        {
+          "voice": "concierge-8",
+          "cosines": {
+            "Leo-P01": 0.3024081339167748,
+            "Leo-P02": 0.3624610739294586,
+            "Leo-P04": 0.3424140990509555,
+            "Leo-P06": 0.05378568080776312,
+            "Flow-pooled": 0.39813022246910057,
+            "Omni-historical": 0.3282175110954938,
+            "Omni-clean18s": 0.3029469048897532,
+            "Omni-C-pooled": 0.4410326827057034,
+            "Omni-C-1": 0.4003555167849827,
+            "Omni-C-2": 0.4253834766775686,
+            "Omni-C-3": 0.3388451782382463
+          },
+          "mean_individual_flow_cosine": 0.265267246926238,
+          "duration_s": 9.42,
+          "active_s": 4.7,
+          "f0_hz_q25_median_q75": [
+            100.11473817610288,
+            122.07681693259185,
+            137.32922460017508
+          ],
+          "voiced_frames": 295,
+          "periodicity_median": 0.9160413891077042,
+          "spectral_centroid_hz": 198.9708121989514,
+          "spectral_tilt_log_ratio": 4.796179770606241,
+          "spectral_flatness": 0.0011172105412250622,
+          "takes": [
+            {
+              "file": "MX-L1_concierge-8.wav",
+              "sha256": "677826878acbf4fb8f4014bf540929de603b4dd798d630aff2c44a6ffa7b5862",
+              "duration_s": 2.76,
+              "active_s": 0.91,
+              "f0_hz_q25_median_q75": [
+                109.31435646624851,
+                125.05150782228226,
+                134.98621877154116
+              ],
+              "voiced_frames": 29,
+              "periodicity_median": 0.8241664469242096,
+              "spectral_centroid_hz": 312.488864207909,
+              "spectral_tilt_log_ratio": 2.7654775758317887,
+              "spectral_flatness": 0.0030993399282123334,
+              "cosines": {
+                "Flow-pooled": 0.39079491164047364,
+                "Omni-historical": 0.3400715198224209,
+                "Omni-clean18s": 0.22089922067884735,
+                "Omni-C-pooled": 0.31922098677300303
+              }
+            },
+            {
+              "file": "MX-L2_concierge-8.wav",
+              "sha256": "ea6c1027dc0297ef760756e47f576dcecdbd76ce7459c87b926924f4aff5da33",
+              "duration_s": 2.61,
+              "active_s": 1.85,
+              "f0_hz_q25_median_q75": [
+                116.15005673075402,
+                133.76605587516667,
+                143.12294858564036
+              ],
+              "voiced_frames": 139,
+              "periodicity_median": 0.9164511561393738,
+              "spectral_centroid_hz": 196.21404745724476,
+              "spectral_tilt_log_ratio": 5.102508127533001,
+              "spectral_flatness": 0.0011910119133545474,
+              "cosines": {
+                "Flow-pooled": 0.37943741800626196,
+                "Omni-historical": 0.30043070426693985,
+                "Omni-clean18s": 0.2721289340328851,
+                "Omni-C-pooled": 0.5465346052357667
+              }
+            },
+            {
+              "file": "MX-L3_concierge-8.wav",
+              "sha256": "cd43d3a80844b241d87e9d9a8eb92295428d4628a967c43d763aef2d33c2aa7c",
+              "duration_s": 2.01,
+              "active_s": 1.06,
+              "f0_hz_q25_median_q75": [
+                91.61266640371011,
+                120.46609898025554,
+                130.29898985100775
+              ],
+              "voiced_frames": 73,
+              "periodicity_median": 0.9474902786314487,
+              "spectral_centroid_hz": 172.5737454234432,
+              "spectral_tilt_log_ratio": 4.657437821932162,
+              "spectral_flatness": 0.0009408357050948162,
+              "cosines": {
+                "Flow-pooled": 0.3081853687289544,
+                "Omni-historical": 0.22511319262915241,
+                "Omni-clean18s": 0.250345067823755,
+                "Omni-C-pooled": 0.2566500313944373
+              }
+            },
+            {
+              "file": "MX-L4_concierge-8.wav",
+              "sha256": "1d7274463f4ad2ff2ff5aae35beacef4495cce4b1a8b0277221f0fc89291b89a",
+              "duration_s": 2.04,
+              "active_s": 1.37,
+              "f0_hz_q25_median_q75": [
+                74.3058593974942,
+                80.92701946175447,
+                88.46303137878763
+              ],
+              "voiced_frames": 61,
+              "periodicity_median": 0.8751687332987785,
+              "spectral_centroid_hz": 221.87815194548773,
+              "spectral_tilt_log_ratio": 4.684094833909145,
+              "spectral_flatness": 0.0015388153360765832,
+              "cosines": {
+                "Flow-pooled": 0.05067629873378171,
+                "Omni-historical": 0.08026242724131685,
+                "Omni-clean18s": 0.05646740123252135,
+                "Omni-C-pooled": 0.02770116064581363
+              }
+            }
+          ]
+        },
+        {
+          "voice": "tutor-5",
+          "cosines": {
+            "Leo-P01": 0.17373887772325158,
+            "Leo-P02": 0.3191754319861677,
+            "Leo-P04": 0.3230804521046866,
+            "Leo-P06": 0.061072285885426805,
+            "Flow-pooled": 0.3616439219189251,
+            "Omni-historical": 0.273190141221221,
+            "Omni-clean18s": 0.23566778662106547,
+            "Omni-C-pooled": 0.3984666639770016,
+            "Omni-C-1": 0.3743791370968247,
+            "Omni-C-2": 0.39548469640330663,
+            "Omni-C-3": 0.17226729529759296
+          },
+          "mean_individual_flow_cosine": 0.21926676192488317,
+          "duration_s": 6.42,
+          "active_s": 4.04,
+          "f0_hz_q25_median_q75": [
+            98.88302341790629,
+            135.35269631703503,
+            152.35336840265174
+          ],
+          "voiced_frames": 253,
+          "periodicity_median": 0.8815407752990723,
+          "spectral_centroid_hz": 281.34033632232246,
+          "spectral_tilt_log_ratio": 3.8514434608396773,
+          "spectral_flatness": 0.0018453676529997676,
+          "takes": [
+            {
+              "file": "MX-L1_tutor-5.wav",
+              "sha256": "4c8a9aacee027088fbd2cec0ff43063d4a0da1da2f38e0009ad8218ae2761ed6",
+              "duration_s": 2.06,
+              "active_s": 0.8,
+              "f0_hz_q25_median_q75": [
+                135.54043054322244,
+                151.07574066797278,
+                169.5326118165117
+              ],
+              "voiced_frames": 33,
+              "periodicity_median": 0.840194508433342,
+              "spectral_centroid_hz": 584.345203925034,
+              "spectral_tilt_log_ratio": 1.1833438474969384,
+              "spectral_flatness": 0.008684753878955238,
+              "cosines": {
+                "Flow-pooled": 0.2618820101435793,
+                "Omni-historical": 0.18687755615982438,
+                "Omni-clean18s": 0.167466135706917,
+                "Omni-C-pooled": 0.36707276413875
+              }
+            },
+            {
+              "file": "MX-L2_tutor-5.wav",
+              "sha256": "08d12e2618be68497ebecee7865e95dfb443f410e32fc1ea82399567bd512000",
+              "duration_s": 2.05,
+              "active_s": 1.69,
+              "f0_hz_q25_median_q75": [
+                135.45516972378303,
+                144.29765116298174,
+                158.7167646383489
+              ],
+              "voiced_frames": 133,
+              "periodicity_median": 0.8998981043696404,
+              "spectral_centroid_hz": 287.57567463338216,
+              "spectral_tilt_log_ratio": 3.987479229222901,
+              "spectral_flatness": 0.001732438515868982,
+              "cosines": {
+                "Flow-pooled": 0.21690340426686522,
+                "Omni-historical": 0.17740631032170442,
+                "Omni-clean18s": 0.11147383088919816,
+                "Omni-C-pooled": 0.282431818065145
+              }
+            },
+            {
+              "file": "MX-L3_tutor-5.wav",
+              "sha256": "73daa846222cd742a15efd0b870d7822b2bc6ae0a4c5c4481b886470b57b9a16",
+              "duration_s": 1.25,
+              "active_s": 0.88,
+              "f0_hz_q25_median_q75": [
+                97.94105501073318,
+                98.80253361626984,
+                103.35554592522385
+              ],
+              "voiced_frames": 54,
+              "periodicity_median": 0.8858188763260841,
+              "spectral_centroid_hz": 248.94151298942285,
+              "spectral_tilt_log_ratio": 3.969680769767777,
+              "spectral_flatness": 0.0017149327063415746,
+              "cosines": {
+                "Flow-pooled": 0.2899531500636571,
+                "Omni-historical": 0.2539942241342076,
+                "Omni-clean18s": 0.21792894216949624,
+                "Omni-C-pooled": 0.2706704616748833
+              }
+            },
+            {
+              "file": "MX-L4_tutor-5.wav",
+              "sha256": "ea8767a12599388ff5123c0939ae8bcb84f04cfdad0b44718701decf087af61a",
+              "duration_s": 1.06,
+              "active_s": 0.89,
+              "f0_hz_q25_median_q75": [
+                86.25586592751438,
+                90.97709377218513,
+                92.67099231691529
+              ],
+              "voiced_frames": 30,
+              "periodicity_median": 0.8688272722065449,
+              "spectral_centroid_hz": 343.5238829180172,
+              "spectral_tilt_log_ratio": 3.99019808919393,
+              "spectral_flatness": 0.001515895098427894,
+              "cosines": {
+                "Flow-pooled": 0.17427887478656223,
+                "Omni-historical": 0.14348589941015627,
+                "Omni-clean18s": 0.08852147892867174,
+                "Omni-C-pooled": 0.25415601389248393
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "Ana": {
+      "references": {
+        "Ana-P01": {
+          "duration_s": 0.8,
+          "active_s": 0.53,
+          "f0_hz_q25_median_q75": [
+            194.7753546121979,
+            225.87529984350945,
+            237.81240894300117
+          ],
+          "voiced_frames": 46,
+          "periodicity_median": 0.9748426247388124,
+          "spectral_centroid_hz": 275.14256933714086,
+          "spectral_tilt_log_ratio": 4.8629643599668695,
+          "spectral_flatness": 0.001734562765559335
+        },
+        "Ana-P03": {
+          "duration_s": 3.1,
+          "active_s": 2.2600000000000002,
+          "f0_hz_q25_median_q75": [
+            177.58215755502258,
+            184.3059572185393,
+            200.81230649534285
+          ],
+          "voiced_frames": 169,
+          "periodicity_median": 0.9617008082568645,
+          "spectral_centroid_hz": 427.33704960710963,
+          "spectral_tilt_log_ratio": 2.7376654646234813,
+          "spectral_flatness": 0.0025372735669224305
+        },
+        "Ana-P05": {
+          "duration_s": 2.16,
+          "active_s": 2.13,
+          "f0_hz_q25_median_q75": [
+            171.84927314658535,
+            184.65156019731748,
+            195.56052307295832
+          ],
+          "voiced_frames": 74,
+          "periodicity_median": 0.8537601754069328,
+          "spectral_centroid_hz": 265.3590603973894,
+          "spectral_tilt_log_ratio": 3.553560435076483,
+          "spectral_flatness": 0.0037110415318625826
+        },
+        "Ana-P06": {
+          "duration_s": 1.004,
+          "active_s": 0.37,
+          "f0_hz_q25_median_q75": [
+            209.44757026034176,
+            215.0771232504965,
+            223.44164798412874
+          ],
+          "voiced_frames": 19,
+          "periodicity_median": 0.9260790124535561,
+          "spectral_centroid_hz": 757.079986294382,
+          "spectral_tilt_log_ratio": 0.43776190292762773,
+          "spectral_flatness": 0.01081244926941331
+        },
+        "Flow-pooled": {
+          "duration_s": 7.064,
+          "active_s": 5.01,
+          "f0_hz_q25_median_q75": [
+            177.83017965682956,
+            191.09540367883002,
+            209.0947869232424
+          ],
+          "voiced_frames": 300,
+          "periodicity_median": 0.9403893854469061,
+          "spectral_centroid_hz": 317.1455237644061,
+          "spectral_tilt_log_ratio": 3.2458810566808194,
+          "spectral_flatness": 0.0028270144996592507
+        },
+        "Omni-historical": {
+          "duration_s": 11.0,
+          "active_s": 4.43,
+          "f0_hz_q25_median_q75": [
+            178.55804902384313,
+            191.81304822715109,
+            209.15801754970354
+          ],
+          "voiced_frames": 336,
+          "periodicity_median": 0.957980977371335,
+          "spectral_centroid_hz": 367.55818651739594,
+          "spectral_tilt_log_ratio": 3.0918160201293454,
+          "spectral_flatness": 0.0006963842901884865
+        },
+        "Omni-C-pooled": {
+          "duration_s": 4.98,
+          "active_s": 3.59,
+          "f0_hz_q25_median_q75": [
+            189.58851800275184,
+            203.45809728608512,
+            211.6721500314827
+          ],
+          "voiced_frames": 321,
+          "periodicity_median": 0.9814466144889593,
+          "spectral_centroid_hz": 253.01888727209615,
+          "spectral_tilt_log_ratio": 4.898085734787186,
+          "spectral_flatness": 0.000629272651401302
+        },
+        "Omni-C-1": {
+          "duration_s": 0.55,
+          "active_s": 0.34,
+          "f0_hz_q25_median_q75": [
+            198.2830931697243,
+            206.50667780598144,
+            238.73486537771518
+          ],
+          "voiced_frames": 24,
+          "periodicity_median": 0.9695596871897578,
+          "spectral_centroid_hz": 250.88249693613528,
+          "spectral_tilt_log_ratio": 5.651322146311374,
+          "spectral_flatness": 0.0006619397612082005
+        },
+        "Omni-C-2": {
+          "duration_s": 2.3,
+          "active_s": 1.6,
+          "f0_hz_q25_median_q75": [
+            184.41220254761663,
+            202.67215556573072,
+            210.67765236712933
+          ],
+          "voiced_frames": 149,
+          "periodicity_median": 0.9798539727926254,
+          "spectral_centroid_hz": 255.91121075025086,
+          "spectral_tilt_log_ratio": 4.631743578865681,
+          "spectral_flatness": 0.0009228381063083439
+        },
+        "Omni-C-3": {
+          "duration_s": 2.13,
+          "active_s": 1.6600000000000001,
+          "f0_hz_q25_median_q75": [
+            192.92113058460723,
+            203.55169589608903,
+            211.73767879328497
+          ],
+          "voiced_frames": 148,
+          "periodicity_median": 0.9888409366831183,
+          "spectral_centroid_hz": 246.38410176837564,
+          "spectral_tilt_log_ratio": 5.1209825973641205,
+          "spectral_flatness": 0.0005526668282078374
+        }
+      },
+      "native_c_windows_s": [
+        [
+          3.55,
+          4.1
+        ],
+        [
+          11.3,
+          13.6
+        ],
+        [
+          17.12,
+          19.25
+        ]
+      ],
+      "ranking": [
+        {
+          "voice": "assistant-6",
+          "cosines": {
+            "Ana-P01": 0.16720441373536962,
+            "Ana-P03": 0.2903308561699699,
+            "Ana-P05": 0.12135213671623715,
+            "Ana-P06": 0.2190273516506595,
+            "Flow-pooled": 0.2912873897369732,
+            "Omni-historical": 0.12843586458025455,
+            "Omni-C-pooled": 0.43355131580096257,
+            "Omni-C-1": 0.011289179790454542,
+            "Omni-C-2": 0.4132440213517528,
+            "Omni-C-3": 0.3854960461197471
+          },
+          "mean_individual_flow_cosine": 0.19947868956805903,
+          "duration_s": 9.68,
+          "active_s": 5.49,
+          "f0_hz_q25_median_q75": [
+            156.9127649713132,
+            172.4513473183169,
+            199.45394873858257
+          ],
+          "voiced_frames": 529,
+          "periodicity_median": 0.9627638421952724,
+          "spectral_centroid_hz": 251.3425059183084,
+          "spectral_tilt_log_ratio": 4.7282265138579485,
+          "spectral_flatness": 0.0007468793438094447,
+          "takes": [
+            {
+              "file": "MX-A1_assistant-6.wav",
+              "sha256": "602f25332dd40481bd18dceee2a97d6d26d0d9a49540b76e93512fc49551cdd2",
+              "duration_s": 0.36,
+              "active_s": 0.21,
+              "f0_hz_q25_median_q75": [
+                170.1212556665686,
+                185.26450722387446,
+                211.80817703639673
+              ],
+              "voiced_frames": 19,
+              "periodicity_median": 0.8630513548851013,
+              "spectral_centroid_hz": 322.85707686260804,
+              "spectral_tilt_log_ratio": 4.693978826709783,
+              "spectral_flatness": 0.0012529948621184913,
+              "cosines": {
+                "Flow-pooled": 0.0137338937294363,
+                "Omni-historical": 0.027711978647440974,
+                "Omni-C-pooled": 0.01999926409831475
+              }
+            },
+            {
+              "file": "MX-A2_assistant-6.wav",
+              "sha256": "a62147068827b8024a986c354985adea90586d7145257e7dade8dfef92e7b975",
+              "duration_s": 2.86,
+              "active_s": 1.83,
+              "f0_hz_q25_median_q75": [
+                166.1205459921042,
+                181.8059978176679,
+                203.53812896944208
+              ],
+              "voiced_frames": 176,
+              "periodicity_median": 0.9626759439706802,
+              "spectral_centroid_hz": 254.62502995687083,
+              "spectral_tilt_log_ratio": 4.325118312517871,
+              "spectral_flatness": 0.0005416839061346492,
+              "cosines": {
+                "Flow-pooled": 0.24856615180134758,
+                "Omni-historical": 0.13346563715890603,
+                "Omni-C-pooled": 0.4428275735358317
+              }
+            },
+            {
+              "file": "MX-A3_assistant-6.wav",
+              "sha256": "835b62d738d80579561692a6a40b392ad991c184a0b061e76b5f200f507bfaa1",
+              "duration_s": 2.19,
+              "active_s": 1.6500000000000001,
+              "f0_hz_q25_median_q75": [
+                148.5080082700781,
+                158.84668665972637,
+                173.75625696175678
+              ],
+              "voiced_frames": 143,
+              "periodicity_median": 0.9610554315149784,
+              "spectral_centroid_hz": 251.93986391894725,
+              "spectral_tilt_log_ratio": 4.708418014374738,
+              "spectral_flatness": 0.0010757008656926356,
+              "cosines": {
+                "Flow-pooled": 0.24908840411276956,
+                "Omni-historical": 0.09812945287473035,
+                "Omni-C-pooled": 0.4420654103324313
+              }
+            },
+            {
+              "file": "MX-A4_assistant-6.wav",
+              "sha256": "f75c915df2f4e0da0750dc496b3c0c703769b2c16ef87cbc68b991fdb85d3139",
+              "duration_s": 4.27,
+              "active_s": 2.21,
+              "f0_hz_q25_median_q75": [
+                155.16751930187496,
+                174.32526790928762,
+                186.31907690561175
+              ],
+              "voiced_frames": 200,
+              "periodicity_median": 0.9660205133259296,
+              "spectral_centroid_hz": 261.767241889246,
+              "spectral_tilt_log_ratio": 4.8374943156052845,
+              "spectral_flatness": 0.0007414570326629002,
+              "cosines": {
+                "Flow-pooled": 0.27544034442788634,
+                "Omni-historical": 0.11691179044236197,
+                "Omni-C-pooled": 0.27413644718803093
+              }
+            }
+          ]
+        },
+        {
+          "voice": "commercial-6",
+          "cosines": {
+            "Ana-P01": 0.0464159177771056,
+            "Ana-P03": 0.17298846184964084,
+            "Ana-P05": 0.21090608337069272,
+            "Ana-P06": 0.17743719999007465,
+            "Flow-pooled": 0.2237584667870519,
+            "Omni-historical": 0.12623229984500195,
+            "Omni-C-pooled": 0.5129979165813926,
+            "Omni-C-1": 0.09375190990074639,
+            "Omni-C-2": 0.4907392283246411,
+            "Omni-C-3": 0.4561268369593123
+          },
+          "mean_individual_flow_cosine": 0.15193691574687845,
+          "duration_s": 10.41,
+          "active_s": 5.54,
+          "f0_hz_q25_median_q75": [
+            184.7633249027332,
+            200.67776461948262,
+            218.8534198311396
+          ],
+          "voiced_frames": 475,
+          "periodicity_median": 0.9520351514220238,
+          "spectral_centroid_hz": 331.3012325017606,
+          "spectral_tilt_log_ratio": 4.245171757741751,
+          "spectral_flatness": 0.0013353826543232848,
+          "takes": [
+            {
+              "file": "MX-A1_commercial-6.wav",
+              "sha256": "812e0cef360c1a85f6a20b23e2b4b94ccf567a11ba12aab79774158aa448046f",
+              "duration_s": 0.78,
+              "active_s": 0.25,
+              "f0_hz_q25_median_q75": [
+                179.86912137362475,
+                183.78875575364972,
+                187.5018463101278
+              ],
+              "voiced_frames": 10,
+              "periodicity_median": 0.8441992849111557,
+              "spectral_centroid_hz": 2506.420349268931,
+              "spectral_tilt_log_ratio": -1.1791581268197018,
+              "spectral_flatness": 0.0694296310475674,
+              "cosines": {
+                "Flow-pooled": 0.12629340008639428,
+                "Omni-historical": 0.09113722352097639,
+                "Omni-C-pooled": -0.001066427065411782
+              }
+            },
+            {
+              "file": "MX-A2_commercial-6.wav",
+              "sha256": "e9c8cc1a926df7ee107fb741cd69beb7de286d4f415c07a94fb9582bc7b37a5e",
+              "duration_s": 2.25,
+              "active_s": 1.2,
+              "f0_hz_q25_median_q75": [
+                186.6998874505046,
+                200.67776461948262,
+                211.81512328946735
+              ],
+              "voiced_frames": 115,
+              "periodicity_median": 0.9409982189536095,
+              "spectral_centroid_hz": 276.84298070135026,
+              "spectral_tilt_log_ratio": 4.932678359548658,
+              "spectral_flatness": 0.0008968551897709184,
+              "cosines": {
+                "Flow-pooled": 0.2086765728006484,
+                "Omni-historical": 0.07119256807141441,
+                "Omni-C-pooled": 0.5432587590092912
+              }
+            },
+            {
+              "file": "MX-A3_commercial-6.wav",
+              "sha256": "985de0ece7d3d2a92ca55513d036f3c3047895c6c8cabcfc60989ca386114a7b",
+              "duration_s": 3.0,
+              "active_s": 2.2600000000000002,
+              "f0_hz_q25_median_q75": [
+                186.17714288331513,
+                202.8857250989814,
+                237.8945936747812
+              ],
+              "voiced_frames": 201,
+              "periodicity_median": 0.9725203234702349,
+              "spectral_centroid_hz": 335.7407611466389,
+              "spectral_tilt_log_ratio": 4.644336642707556,
+              "spectral_flatness": 0.001154406933942205,
+              "cosines": {
+                "Flow-pooled": 0.18080756763678488,
+                "Omni-historical": 0.05982365788056038,
+                "Omni-C-pooled": 0.43595759897862374
+              }
+            },
+            {
+              "file": "MX-A4_commercial-6.wav",
+              "sha256": "65a20ff18f830289d89b9b188c423047aa32e0215e95a2842471990359b5705e",
+              "duration_s": 4.38,
+              "active_s": 2.17,
+              "f0_hz_q25_median_q75": [
+                177.09797168634165,
+                190.99517190882494,
+                220.6952059491527
+              ],
+              "voiced_frames": 152,
+              "periodicity_median": 0.9168525077402592,
+              "spectral_centroid_hz": 393.7760410635311,
+              "spectral_tilt_log_ratio": 3.5140053324073874,
+              "spectral_flatness": 0.0018977345128636167,
+              "cosines": {
+                "Flow-pooled": 0.13746202193447948,
+                "Omni-historical": 0.0998841553292219,
+                "Omni-C-pooled": 0.3447692199505339
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "native_c_sha256": "c837883664614595e9c8af00597dddcbfe1533893aeca685f200c9fc8fc5202c"
+}

@@ -1,0 +1,12 @@
+{
+  "tipo": "resultado",
+  "bloque": "B02",
+  "id": "B02.02-V01",
+  "estado": "recibido",
+  "estimado_mxn": 0,
+  "archivo": "bloques/B02/B02.02-V01/original.mp4",
+  "proveedor_id": "3143b849-62f4-4a0e-b801-d6be5fafe9d4/rev2",
+  "variacion_creditos_flow": -24,
+  "saldo_despues": 943,
+  "nota": "Envío único 10:35:10 CST. Extensión de B02.01 a 14 s, saldo a las 10:35:20."
+}

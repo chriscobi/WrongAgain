@@ -1,0 +1,32 @@
+frame:83   pts:84992   pts_time:1.77067
+lavfi.silence_start=1.65133
+frame:101  pts:103424  pts_time:2.15467
+lavfi.silence_end=2.16083
+lavfi.silence_duration=0.5095
+frame:133  pts:136192  pts_time:2.83733
+lavfi.silence_start=2.72944
+frame:170  pts:174080  pts_time:3.62667
+lavfi.silence_end=3.63508
+lavfi.silence_duration=0.905646
+frame:192  pts:196608  pts_time:4.096
+lavfi.silence_start=3.99119
+frame:254  pts:260096  pts_time:5.41867
+lavfi.silence_end=5.42483
+lavfi.silence_duration=1.43365
+frame:370  pts:378880  pts_time:7.89333
+lavfi.silence_start=7.7786
+frame:537  pts:549888  pts_time:11.456
+lavfi.silence_end=11.4675
+lavfi.silence_duration=3.6889
+frame:634  pts:649216  pts_time:13.5253
+lavfi.silence_start=13.4082
+frame:666  pts:681984  pts_time:14.208
+lavfi.silence_end=14.2275
+lavfi.silence_duration=0.819271
+frame:705  pts:721920  pts_time:15.04
+lavfi.silence_start=14.9413
+frame:808  pts:827392  pts_time:17.2373
+lavfi.silence_end=17.2383
+lavfi.silence_duration=2.29696
+frame:901  pts:922624  pts_time:19.2213
+lavfi.silence_start=19.1093

@@ -1,0 +1,14 @@
+{
+ "moneda":"MXN",
+ "fuente":"Histórico de conversación. Sin consultas de cuenta en la planificación.",
+ "lecturas":[{"fecha":"2026-12-31T02:09:41-06:00","saldo":160.15},{"fecha":"2026-12-31T02:48:06-06:00","saldo":106.00}],
+ "descenso_observado":54.15,
+ "cargo_apertura_liquidado":null,
+ "metodo":"El descenso de saldo es una base de planificación por 30 s. No sumarlo al estimado por tokens de B01. No se conocen todos los cargos. El total se calcula antes de redondear cada bloque.",
+ "estimado_base_291s":525.26,
+ "margen_pct":30,
+ "estimado_291s_con_margen":682.83,
+ "estimado_episodio_con_apertura_y_margen_restante":736.98,
+ "permiso_nuevo_mxn":0,
+ "cuota_Codex":"Se mide y registra por separado. Ninguna inferencia desde el saldo de Google."
+}

@@ -1,0 +1,13 @@
+{
+  "tipo": "resultado",
+  "bloque": "B02",
+  "id": "B02.01-V01",
+  "estado": "recibido",
+  "estimado_mxn": 0,
+  "archivo": "bloques/B02/B02.01-V01/E03-B02.01-Flow.mp4",
+  "proveedor_id": "3143b849-62f4-4a0e-b801-d6be5fafe9d4",
+  "variacion_creditos_flow": -18,
+  "saldo_antes": 985,
+  "saldo_despues": 967,
+  "nota": "Único envío a las 09:41:56 CST del 31/12/26, 985 a 967 a las 09:42 CST según el operador. Original 720p descargado. Sin voces seleccionables por ID."
+}

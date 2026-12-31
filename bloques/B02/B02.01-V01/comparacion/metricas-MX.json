@@ -1,0 +1,219 @@
+{
+  "metodo": "WeSpeaker ResNet34, YIN, mono 16 kHz. Mediana de cosenos respecto a cuatro tomas MX de B01. El centro es el promedio normalizado de sus cuatro vectores unitarios. La referencia interna resume las seis parejas de B01. La escucha usa mono 48 kHz, bordes de 3 ms, ganancia fija por fragmento y 450 ms de silencio entre turnos.",
+  "modelo_sha256": "9fea6516d7ad6bf0a76c7689f5a49b65d330fad6dde96c91bb4435ffbfe056a1",
+  "limites": "El coseno no indica una probabilidad. Frases breves, distinta interpretación y ambiente de Flow pueden alterar las medidas. F0 se calcula solo en ventanas periódicas.",
+  "actores": {
+    "Ana": {
+      "B01": [
+        {
+          "archivo": "voces/MX-A1_assistant-6.wav",
+          "sha256": "602f25332dd40481bd18dceee2a97d6d26d0d9a49540b76e93512fc49551cdd2",
+          "inicio_s": 0,
+          "fin_s": 0.36,
+          "Hz_mediana": 185.3,
+          "ventanas_periodicas": 19,
+          "periodicidad": 0.863
+        },
+        {
+          "archivo": "voces/MX-A2_assistant-6.wav",
+          "sha256": "a62147068827b8024a986c354985adea90586d7145257e7dade8dfef92e7b975",
+          "inicio_s": 0,
+          "fin_s": 2.86,
+          "Hz_mediana": 181.8,
+          "ventanas_periodicas": 176,
+          "periodicidad": 0.963
+        },
+        {
+          "archivo": "voces/MX-A3_assistant-6.wav",
+          "sha256": "835b62d738d80579561692a6a40b392ad991c184a0b061e76b5f200f507bfaa1",
+          "inicio_s": 0,
+          "fin_s": 2.19,
+          "Hz_mediana": 158.8,
+          "ventanas_periodicas": 143,
+          "periodicidad": 0.961
+        },
+        {
+          "archivo": "voces/MX-A4_assistant-6.wav",
+          "sha256": "f75c915df2f4e0da0750dc496b3c0c703769b2c16ef87cbc68b991fdb85d3139",
+          "inicio_s": 0,
+          "fin_s": 4.27,
+          "Hz_mediana": 174.3,
+          "ventanas_periodicas": 200,
+          "periodicidad": 0.966
+        }
+      ],
+      "cosenos_internos_B01": [
+        0.24,
+        0.089,
+        0.573,
+        0.14,
+        0.516,
+        0.632
+      ],
+      "mediana_interna": 0.378,
+      "F0_mediana_de_medianas": 178.05,
+      "Flow": {
+        "archivo": "bloques/B02/B02.01-V01/E03-B02.01-Flow.mp4",
+        "sha256": "d1ee0017afaee6e98403b66c534b94c4deb0625dac3141ccf480ca935886b1af",
+        "inicio_s": 2.56,
+        "fin_s": 2.96,
+        "Hz_mediana": 210.2,
+        "ventanas_periodicas": 15,
+        "periodicidad": 0.92,
+        "cosenos_B01": [
+          0.238,
+          0.249,
+          0.187,
+          0.311
+        ],
+        "mediana": 0.243,
+        "coseno_centro": 0.34
+      },
+      "TTS": {
+        "archivo": "bloques/B02/B02.01.R1-T01/Ana.wav",
+        "sha256": "5227002643a9a66798b4e301a1def4a63645b35cfc8783e0f5639330664b5ff5",
+        "inicio_s": 0,
+        "fin_s": 0.4,
+        "Hz_mediana": 170.4,
+        "ventanas_periodicas": 14,
+        "periodicidad": 0.921,
+        "cosenos_B01": [
+          -0.119,
+          0.05,
+          0.038,
+          0.05
+        ],
+        "mediana": 0.044,
+        "coseno_centro": 0.006
+      },
+      "escucha": {
+        "archivo": "Ana-B01-Flow-TTS.wav",
+        "orden": [
+          "voces/MX-A3_assistant-6.wav",
+          "bloques/B02/B02.01-V01/E03-B02.01-Flow.mp4",
+          "bloques/B02/B02.01.R1-T01/Ana.wav"
+        ],
+        "sha256": "7d7d0ed2baf4170b4eab750cc26b3253869c8a5d857a0255b19c3649537a337b"
+      }
+    },
+    "Leo": {
+      "B01": [
+        {
+          "archivo": "voces/MX-L1_concierge-8.wav",
+          "sha256": "677826878acbf4fb8f4014bf540929de603b4dd798d630aff2c44a6ffa7b5862",
+          "inicio_s": 0,
+          "fin_s": 2.76,
+          "Hz_mediana": 125.1,
+          "ventanas_periodicas": 29,
+          "periodicidad": 0.824
+        },
+        {
+          "archivo": "voces/MX-L2_concierge-8.wav",
+          "sha256": "ea6c1027dc0297ef760756e47f576dcecdbd76ce7459c87b926924f4aff5da33",
+          "inicio_s": 0,
+          "fin_s": 2.61,
+          "Hz_mediana": 133.8,
+          "ventanas_periodicas": 139,
+          "periodicidad": 0.916
+        },
+        {
+          "archivo": "voces/MX-L3_concierge-8.wav",
+          "sha256": "cd43d3a80844b241d87e9d9a8eb92295428d4628a967c43d763aef2d33c2aa7c",
+          "inicio_s": 0,
+          "fin_s": 2.01,
+          "Hz_mediana": 120.5,
+          "ventanas_periodicas": 73,
+          "periodicidad": 0.947
+        },
+        {
+          "archivo": "voces/MX-L4_concierge-8.wav",
+          "sha256": "1d7274463f4ad2ff2ff5aae35beacef4495cce4b1a8b0277221f0fc89291b89a",
+          "inicio_s": 0,
+          "fin_s": 2.04,
+          "Hz_mediana": 80.9,
+          "ventanas_periodicas": 61,
+          "periodicidad": 0.875
+        }
+      ],
+      "cosenos_internos_B01": [
+        0.396,
+        0.427,
+        0.458,
+        0.338,
+        0.296,
+        0.329
+      ],
+      "mediana_interna": 0.367,
+      "F0_mediana_de_medianas": 122.8,
+      "Flow": {
+        "archivo": "bloques/B02/B02.01-V01/E03-B02.01-Flow.mp4",
+        "sha256": "d1ee0017afaee6e98403b66c534b94c4deb0625dac3141ccf480ca935886b1af",
+        "inicio_s": 3.66,
+        "fin_s": 5.65,
+        "Hz_mediana": 127.3,
+        "ventanas_periodicas": 51,
+        "periodicidad": 0.853,
+        "cosenos_B01": [
+          0.274,
+          0.387,
+          0.234,
+          0.115
+        ],
+        "mediana": 0.254,
+        "coseno_centro": 0.347,
+        "control_sin_pausa": {
+          "ventanas_s": [
+            [
+              3.69,
+              4.01
+            ],
+            [
+              4.78,
+              5.65
+            ]
+          ],
+          "mediana": 0.241
+        }
+      },
+      "TTS": {
+        "archivo": "bloques/B02/B02.01.R2-T01/Leo.wav",
+        "sha256": "bdc5f7a91e22817cb5e00bec974d147409dc6142828919c7a6d6c939b3fc3791",
+        "inicio_s": 0,
+        "fin_s": 2.69,
+        "Hz_mediana": 156.4,
+        "ventanas_periodicas": 29,
+        "periodicidad": 0.86,
+        "cosenos_B01": [
+          0.457,
+          0.286,
+          0.415,
+          0.276
+        ],
+        "mediana": 0.35,
+        "coseno_centro": 0.492,
+        "control_sin_pausa": {
+          "ventanas_s": [
+            [
+              0,
+              0.46
+            ],
+            [
+              1.65,
+              2.69
+            ]
+          ],
+          "mediana": 0.357
+        }
+      },
+      "escucha": {
+        "archivo": "Leo-B01-Flow-TTS.wav",
+        "orden": [
+          "voces/MX-L2_concierge-8.wav",
+          "bloques/B02/B02.01-V01/E03-B02.01-Flow.mp4",
+          "bloques/B02/B02.01.R2-T01/Leo.wav"
+        ],
+        "sha256": "05183994d87633962c03c8cc88b72c80c473313e94c28d8d03c1b4735ef6c598"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "tipo": "resultado",
+  "bloque": "B02",
+  "id": "B02.01.R2-T02",
+  "nota": "Estimación con tarifas y cambio de B01, no liquidado.",
+  "estado": "recibido",
+  "estimado_mxn": 0.01359,
+  "archivo": "bloques/B02/B02.01.R2-T02/Leo.wav",
+  "proveedor_id": "v1_ChZ3WGcyYTRDTEk4T2RxdHNQNjRteWNREhZ3WGcyYTRDTEk4T2RxdHNQNjRteWNR",
+  "utc": "2026-12-31T15:46:16.032494+00:00",
+  "huellas": {
+    "archivo": "deb13b6e6b8dba8536f39bde56a6bd23fc5bb6e614f21d4b17d67834965e146b"
+  }
+}

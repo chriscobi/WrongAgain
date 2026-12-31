@@ -1,0 +1,16 @@
+{
+  "tipo": "inicio",
+  "bloque": "B02",
+  "unidad": "B02.01",
+  "id": "B02.01-V01",
+  "permiso": "Chris autorizó una sola escena B02.01, 18 créditos de Flow y hasta 1 MXN para Google TTS. Dos versiones de la misma imagen.",
+  "modelo": "Flow · Omni 1.2 Flash",
+  "solicitud": "bloques/B02/B02.01-V01/solicitud.json",
+  "reserva_mxn": 0,
+  "reserva_creditos_flow": 18,
+  "nota": "Una salida con diálogo nativo, adjunto 719. Reserva en créditos, sin MXN de AI Studio.",
+  "utc": "2026-12-31T15:41:15.793533+00:00",
+  "huellas": {
+    "solicitud": "ddb82d587fe36dfc588fe5b87bd23ced235691e06127c8810a16d83fc4458443"
+  }
+}

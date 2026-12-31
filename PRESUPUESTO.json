@@ -1,0 +1,71 @@
+{
+  "moneda": "MXN",
+  "fuente": "Histórico de conversación. Sin consultas de cuenta en la planificación.",
+  "lecturas": [
+    {
+      "fecha": "2026-12-31T02:09:41-06:00",
+      "saldo": 160.15
+    },
+    {
+      "fecha": "2026-12-31T02:48:06-06:00",
+      "saldo": 106.0
+    }
+  ],
+  "descenso_observado": 54.15,
+  "cargo_apertura_liquidado": null,
+  "metodo": "El descenso de saldo es una base de planificación por 30 s. No sumarlo al estimado por tokens de B01. No se conocen todos los cargos. El total se calcula antes de redondear cada bloque.",
+  "estimado_base_291s": 525.26,
+  "margen_pct": 30,
+  "estimado_291s_con_margen": 682.83,
+  "estimado_episodio_con_apertura_y_margen_restante": 736.98,
+  "permiso_nuevo_mxn": 1,
+  "cuota_Codex": "Se mide y registra por separado. Ninguna inferencia desde el saldo de Google.",
+  "estimacion_apertura_mxn": 47.27,
+  "plan_por_bloque_mxn": {
+    "B02": {
+      "base": 108.3,
+      "con_margen": 140.79,
+      "comprometido_con_reservas": 0.03
+    },
+    "B03": {
+      "base": 108.3,
+      "con_margen": 140.79,
+      "comprometido_con_reservas": 0.0
+    },
+    "B04": {
+      "base": 108.3,
+      "con_margen": 140.79,
+      "comprometido_con_reservas": 0.0
+    },
+    "B05": {
+      "base": 108.3,
+      "con_margen": 140.79,
+      "comprometido_con_reservas": 0.0
+    },
+    "B06": {
+      "base": 92.06,
+      "con_margen": 119.67,
+      "comprometido_con_reservas": 0.0
+    }
+  },
+  "comprometido_nuevo_mxn": 0.03,
+  "reservas_flow_por_intento": {
+    "B02.01-V01": 18,
+    "B02.02-V01": 24
+  },
+  "variacion_flow_por_intento": {
+    "B02.01-V01": -18,
+    "B02.02-V01": -24
+  },
+  "cargos_confirmados_mxn": {},
+  "ultima_lectura_registrada": {
+    "tipo": "corte",
+    "bloque": "B02",
+    "cuota_pct": null,
+    "saldo_mxn": null,
+    "saldo_flow_creditos": 967,
+    "nota": "31/12/2026. Prueba única B02.01 completa. Saldo observado Flow 967 a las 09:42 CST. Google TTS estimado 0.02777 MXN, sin lectura actual de saldo en pesos ni de cuota de Codex. Escuchar los dos vídeos y esperar elección de Chris. No generar B02.02 ni reintentar.",
+    "utc": "2026-12-31T15:47:58.678718+00:00",
+    "huellas": {}
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "archivo": "E03-La-funcion-que-me-perdi-Omni-ES.mp4",
+  "sha256": "a56f38dbc00f2dd66ccf27007e15e708a59feefa907fd27e6253a9e405f61764",
+  "bytes": 15943572,
+  "video_h264_sha256_ambos": "af86c7fd524f223b83975732f58782558d25647b387bbdec6cd6bd3ae63fb7e4",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "30.000000",
+      "nb_read_frames": "720"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "30.000000",
+      "nb_read_frames": "1407"
+    }
+  ],
+  "decodificado": true,
+  "ambiente_sha256": "bdbb065d59551f2da777811ae401a24a55cd465e43ccf0a38ea5b51f095bb0c1",
+  "master_TTS_sha256": "2dd49fe4aded980d1e3c68f02c1c9a965a7def210212cd0d73d6d9a821b6a852",
+  "cortes_nativos": [
+    {
+      "origen": "A",
+      "inicio_s": 1.01,
+      "fin_s": 8.6,
+      "desplazamiento_s": 2.25,
+      "ganancia_db": -0.15,
+      "cruce_s": 0.105
+    },
+    {
+      "origen": "C",
+      "inicio_s": 10.76,
+      "fin_s": 19.67,
+      "desplazamiento_s": 5.0,
+      "ganancia_db": -1.1,
+      "cruce_s": 0.105
+    }
+  ],
+  "dialogo_TTS": false,
+  "niveles": {
+    "input_i": "-17.02",
+    "input_tp": "-1.83",
+    "input_lra": "18.00",
+    "input_thresh": "-29.68",
+    "output_i": "-15.28",
+    "output_tp": "-1.50",
+    "output_lra": "12.30",
+    "output_thresh": "-27.34",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.72"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "instruccion": "Sólo B02.02, 03 y 04 en Flow con audio nativo. Una salida por toma. Sin TTS, tratamiento vocal ni B02.05.",
+  "generacion": true,
+  "intentos_permitidos": [
+    "B02.02-V01",
+    "B02.03-V01",
+    "B02.04-V01"
+  ],
+  "tope_creditos_flow_por_intento": 30,
+  "tope_nuevo_mxn": 1,
+  "aprobacion_artistica_b01": null,
+  "cuota_codex_actual_pct": null,
+  "consumo_b01_pct_segun_usuario": 40,
+  "observacion": "78 créditos previstos por 26 s a la tarifa de B02.01. El tope MXN es histórico del encargo anterior. Esta fase no autoriza gastos en MXN.",
+  "limite_operativo_flow": {
+    "B02.02-V01": 24,
+    "B02.03-V01": 24,
+    "B02.04-V01": 30
+  }
+}

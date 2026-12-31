@@ -1,0 +1,76 @@
+{
+  "file": "entrega/E03-La-funcion-que-me-perdi-MX.mp4",
+  "sha256": "2dd49fe4aded980d1e3c68f02c1c9a965a7def210212cd0d73d6d9a821b6a852",
+  "bytes": 15939073,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "30.000000",
+      "nb_read_frames": "720"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "30.000000",
+      "nb_read_frames": "1407"
+    }
+  ],
+  "decoded": true,
+  "levels": {
+    "input_i": "-16.11",
+    "input_tp": "-1.31",
+    "input_lra": "5.50",
+    "input_thresh": "-27.48",
+    "output_i": "-14.99",
+    "output_tp": "-1.50",
+    "output_lra": "4.00",
+    "output_thresh": "-26.40",
+    "normalization_type": "dynamic",
+    "target_offset": "-1.01"
+  },
+  "originals_verified": true,
+  "estimates_usd": {
+    "planos\\A.json": 0.7077225,
+    "planos\\B.json": 0.501663,
+    "planos\\C.json": 0.7885785,
+    "planos\\D.json": 0.353517,
+    "voces\\A2_assistant-6.json": 0.0008075,
+    "voces\\A2_commercial-6.json": 0.0007805,
+    "voces\\A2_training-7.json": 0.0005285,
+    "voces\\L2_concierge-8.json": 0.00062,
+    "voces\\L2_podcaster-3.json": 0.000521,
+    "voces\\L2_tutor-5.json": 0.000503,
+    "voces\\MX-A1_assistant-6.json": 8.25e-05,
+    "voces\\MX-A1_commercial-6.json": 0.0001815,
+    "voces\\MX-A2_assistant-6.json": 0.0006545,
+    "voces\\MX-A2_commercial-6.json": 0.0005195,
+    "voces\\MX-A3_assistant-6.json": 0.0005015,
+    "voces\\MX-A3_commercial-6.json": 0.0006815,
+    "voces\\MX-A4_assistant-6.json": 0.0009715,
+    "voces\\MX-A4_commercial-6.json": 0.0009985,
+    "voces\\MX-L1_concierge-8.json": 0.000625,
+    "voces\\MX-L1_tutor-5.json": 0.000472,
+    "voces\\MX-L2_concierge-8.json": 0.000602,
+    "voces\\MX-L2_tutor-5.json": 0.000476,
+    "voces\\MX-L3_concierge-8.json": 0.0004625,
+    "voces\\MX-L3_tutor-5.json": 0.0002915,
+    "voces\\MX-L4_concierge-8.json": 0.0004625,
+    "voces\\MX-L4_tutor-5.json": 0.0002465
+  },
+  "total_usd": 2.3634705,
+  "planning_mxn_per_usd": 20,
+  "total_planning_mxn": 47.27,
+  "budget_mxn": 150,
+  "prepaid_visible_mxn": [
+    160.15,
+    160.15
+  ],
+  "settled_mxn": null
+}

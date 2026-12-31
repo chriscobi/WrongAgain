@@ -1,0 +1,17 @@
+{
+  "tipo": "inicio",
+  "bloque": "B02",
+  "unidad": "B02.02",
+  "id": "B02.02-V01",
+  "permiso": "Encargo de Chris en Google Flow. B02.02 a B02.04 con audio nativo. Una salida por toma.",
+  "modelo": "Omni 1.2 Flash 720p 16:9 x1",
+  "solicitud": "bloques/B02/B02.02-V01/prompt-en.txt",
+  "reserva_mxn": 0,
+  "reserva_creditos_flow": 24,
+  "saldo_antes": 967,
+  "nota": "Extender 06–14 desde 3143b849-62f4-4a0e-b801-d6be5fafe9d4, saldo 10:34 CST.",
+  "utc": "2026-12-31T16:34:54.897640+00:00",
+  "huellas": {
+    "solicitud": "7486df48d5fcb9439e5be5081a51b1abafde80de5faf1fa7452417e27b00137e"
+  }
+}

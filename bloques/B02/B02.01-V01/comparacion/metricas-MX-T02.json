@@ -1,0 +1,126 @@
+{
+  "metodo": "WeSpeaker ResNet34, YIN, mono 16 kHz. Mediana de cosenos respecto a cuatro tomas MX de B01. El centro es el promedio normalizado de sus cuatro vectores unitarios. La referencia interna resume las seis parejas de B01. La escucha usa mono 48 kHz, bordes de 3 ms, ganancia fija por fragmento y 450 ms de silencio entre turnos. La escucha conserva la pausa y exhalación de la lectura T02 completa. El control sin pausa mide solo las dos ventanas de diálogo.",
+  "modelo_sha256": "9fea6516d7ad6bf0a76c7689f5a49b65d330fad6dde96c91bb4435ffbfe056a1",
+  "limites": "El coseno no indica una probabilidad. Frases breves, distinta interpretación y ambiente de Flow pueden alterar las medidas. F0 se calcula solo en ventanas periódicas.",
+  "actores": {
+    "Leo": {
+      "B01": [
+        {
+          "archivo": "voces/MX-L1_concierge-8.wav",
+          "sha256": "677826878acbf4fb8f4014bf540929de603b4dd798d630aff2c44a6ffa7b5862",
+          "inicio_s": 0,
+          "fin_s": 2.76,
+          "Hz_mediana": 125.1,
+          "ventanas_periodicas": 29,
+          "periodicidad": 0.824
+        },
+        {
+          "archivo": "voces/MX-L2_concierge-8.wav",
+          "sha256": "ea6c1027dc0297ef760756e47f576dcecdbd76ce7459c87b926924f4aff5da33",
+          "inicio_s": 0,
+          "fin_s": 2.61,
+          "Hz_mediana": 133.8,
+          "ventanas_periodicas": 139,
+          "periodicidad": 0.916
+        },
+        {
+          "archivo": "voces/MX-L3_concierge-8.wav",
+          "sha256": "cd43d3a80844b241d87e9d9a8eb92295428d4628a967c43d763aef2d33c2aa7c",
+          "inicio_s": 0,
+          "fin_s": 2.01,
+          "Hz_mediana": 120.5,
+          "ventanas_periodicas": 73,
+          "periodicidad": 0.947
+        },
+        {
+          "archivo": "voces/MX-L4_concierge-8.wav",
+          "sha256": "1d7274463f4ad2ff2ff5aae35beacef4495cce4b1a8b0277221f0fc89291b89a",
+          "inicio_s": 0,
+          "fin_s": 2.04,
+          "Hz_mediana": 80.9,
+          "ventanas_periodicas": 61,
+          "periodicidad": 0.875
+        }
+      ],
+      "cosenos_internos_B01": [
+        0.396,
+        0.427,
+        0.458,
+        0.338,
+        0.296,
+        0.329
+      ],
+      "mediana_interna": 0.367,
+      "F0_mediana_de_medianas": 122.8,
+      "Flow": {
+        "archivo": "bloques/B02/B02.01-V01/E03-B02.01-Flow.mp4",
+        "sha256": "d1ee0017afaee6e98403b66c534b94c4deb0625dac3141ccf480ca935886b1af",
+        "inicio_s": 3.66,
+        "fin_s": 5.65,
+        "Hz_mediana": 127.3,
+        "ventanas_periodicas": 51,
+        "periodicidad": 0.853,
+        "cosenos_B01": [
+          0.274,
+          0.387,
+          0.234,
+          0.115
+        ],
+        "mediana": 0.254,
+        "coseno_centro": 0.347,
+        "control_sin_pausa": {
+          "ventanas_s": [
+            [
+              3.69,
+              4.01
+            ],
+            [
+              4.78,
+              5.65
+            ]
+          ],
+          "mediana": 0.241
+        }
+      },
+      "TTS": {
+        "archivo": "bloques/B02/B02.01.R2-T02/Leo.wav",
+        "sha256": "deb13b6e6b8dba8536f39bde56a6bd23fc5bb6e614f21d4b17d67834965e146b",
+        "inicio_s": 0,
+        "fin_s": 2.97,
+        "Hz_mediana": 112.6,
+        "ventanas_periodicas": 31,
+        "periodicidad": 0.834,
+        "cosenos_B01": [
+          0.39,
+          0.413,
+          0.542,
+          0.433
+        ],
+        "mediana": 0.423,
+        "coseno_centro": 0.61,
+        "control_sin_pausa": {
+          "ventanas_s": [
+            [
+              0,
+              0.45
+            ],
+            [
+              2.17,
+              2.97
+            ]
+          ],
+          "mediana": 0.42
+        }
+      },
+      "escucha": {
+        "archivo": "Leo-B01-Flow-TTS-T02.wav",
+        "orden": [
+          "voces/MX-L2_concierge-8.wav",
+          "bloques/B02/B02.01-V01/E03-B02.01-Flow.mp4",
+          "bloques/B02/B02.01.R2-T02/Leo.wav"
+        ],
+        "sha256": "9fce0bbcd0094a2bee0ab1f20102126895b44988fd9a18b10244641cad33b5d7"
+      }
+    }
+  }
+}

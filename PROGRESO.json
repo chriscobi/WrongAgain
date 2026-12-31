@@ -1,0 +1,451 @@
+{
+  "episodio": "E03",
+  "fps": 24,
+  "cuadros": 7704,
+  "duracion_s": 321,
+  "autorizacion": {
+    "instruccion": "Sólo B02.02, 03 y 04 en Flow con audio nativo. Una salida por toma. Sin TTS, tratamiento vocal ni B02.05.",
+    "generacion": true,
+    "intentos_permitidos": [
+      "B02.02-V01",
+      "B02.03-V01",
+      "B02.04-V01"
+    ],
+    "tope_creditos_flow_por_intento": 30,
+    "tope_nuevo_mxn": 1,
+    "aprobacion_artistica_b01": null,
+    "cuota_codex_actual_pct": null,
+    "consumo_b01_pct_segun_usuario": 40,
+    "observacion": "78 créditos previstos por 26 s a la tarifa de B02.01. El tope MXN es histórico del encargo anterior. Esta fase no autoriza gastos en MXN.",
+    "limite_operativo_flow": {
+      "B02.02-V01": 24,
+      "B02.03-V01": 24,
+      "B02.04-V01": 30
+    }
+  },
+  "siguiente": {
+    "bloque": "B02",
+    "unidad": "B02.03",
+    "ultimo_empalme_registrado": "bloques/B02/B02.02-V01/fin-1055.png",
+    "conciliar_antes_de_enviar": []
+  },
+  "bloques": {
+    "B01": {
+      "estado": "exportado",
+      "aprobacion_usuario": null,
+      "acumulado_objetivo_s": 30
+    },
+    "B02": {
+      "estado": "en curso",
+      "aprobacion_usuario": null,
+      "acumulado_objetivo_s": 90
+    },
+    "B03": {
+      "estado": "planificado",
+      "aprobacion_usuario": null,
+      "acumulado_objetivo_s": 150
+    },
+    "B04": {
+      "estado": "planificado",
+      "aprobacion_usuario": null,
+      "acumulado_objetivo_s": 210
+    },
+    "B05": {
+      "estado": "planificado",
+      "aprobacion_usuario": null,
+      "acumulado_objetivo_s": 270
+    },
+    "B06": {
+      "estado": "planificado",
+      "aprobacion_usuario": null,
+      "acumulado_objetivo_s": 321
+    },
+    "B07": {
+      "estado": "pendiente",
+      "aprobacion_usuario": null
+    }
+  },
+  "apertura": {
+    "archivo": "entrega/E03-La-funcion-que-me-perdi-MX.mp4",
+    "sha256": "2dd49fe4aded980d1e3c68f02c1c9a965a7def210212cd0d73d6d9a821b6a852",
+    "cortes": [
+      {
+        "id": "E03-P01",
+        "archivo": "originales/B.mp4",
+        "desde": 0,
+        "hasta": 54
+      },
+      {
+        "id": "E03-P02",
+        "archivo": "originales/A.mp4",
+        "desde": 0,
+        "hasta": 73
+      },
+      {
+        "id": "E03-P03",
+        "archivo": "originales/A.mp4",
+        "desde": 73,
+        "hasta": 115
+      },
+      {
+        "id": "E03-P04",
+        "archivo": "originales/A.mp4",
+        "desde": 115,
+        "hasta": 191
+      },
+      {
+        "id": "E03-P05",
+        "archivo": "originales/A.mp4",
+        "desde": 191,
+        "hasta": 216
+      },
+      {
+        "id": "E03-P06",
+        "archivo": "originales/B.mp4",
+        "desde": 66,
+        "hasta": 168
+      },
+      {
+        "id": "E03-P07",
+        "archivo": "originales/C.mp4",
+        "desde": 252,
+        "hasta": 480
+      },
+      {
+        "id": "E03-P08",
+        "archivo": "originales/D.mp4",
+        "desde": 0,
+        "hasta": 120
+      }
+    ]
+  },
+  "tomas": {
+    "B02.01": {
+      "estado": "revisada",
+      "desde": 720,
+      "hasta": 864,
+      "seleccion": {
+        "tipo": "toma",
+        "bloque": "B02",
+        "unidad": "B02.01",
+        "intentos": [
+          "B02.01-V01",
+          "B02.01.R1-T01",
+          "B02.01.R2-T02"
+        ],
+        "archivo": "bloques/B02/B02.01-V01/E03-B02.01-Google-TTS-MX.mp4",
+        "control": "bloques/B02/B02.01-V01/PARTE.md",
+        "empalme": "bloques/B02/B02.01-V01/fin-0863.png",
+        "nota": "Dos variantes de audio, imagen idéntica. TTS como propuesta para continuidad, sin aprobación artística. Original en evento 000004.",
+        "utc": "2026-12-31T15:47:58.448281+00:00",
+        "huellas": {
+          "archivo": "0b21c45bc2c84b6eb3f903fbc3feab25c0ab50cedebe0c5ca57bf28a2aa9c196",
+          "control": "624affdfb359fd2b1ff1806a7bdeffd4fd4aca287533f84856793d4de4f1c201",
+          "empalme": "ee36148f36877e1464926f7c97e59090d761a700a151d682b32323ff3e2b8c49"
+        }
+      }
+    },
+    "B02.02": {
+      "estado": "revisada",
+      "desde": 864,
+      "hasta": 1056,
+      "seleccion": {
+        "tipo": "toma",
+        "bloque": "B02",
+        "unidad": "B02.02",
+        "intentos": [
+          "B02.02-V01"
+        ],
+        "archivo": "bloques/B02/B02.02-V01/E03-B02.02-Flow.mp4",
+        "control": "bloques/B02/B02.02-V01/PARTE.md",
+        "empalme": "bloques/B02/B02.02-V01/fin-1055.png",
+        "nota": "00:36–00:44 · [864,1056). Extensión de B02.01. Se conservaron los cuadros [144,336) del archivo de 14 s con su sonido. Acercamiento frontal al visor negro con dos remaches diagonales. Aparecen tres detecciones nuevas, cuatro en total. Ana dice «Va otro. Un fotón» en lugar de la explicación completa. Leo dice «Ni cerquita. A ver, mándalos más rápido». Sin personas en cuadro. B02.04 retoma el visor desde aquí. Pendiente de valoración de Chris.",
+        "utc": "2026-12-31T16:37:27.369357+00:00",
+        "huellas": {
+          "archivo": "b632f0f00065cf7494735325e49f15c0f662ce8f9edd1dfa06ff6d204235a8a4",
+          "control": "a02dc3638ad49fa739d9a06e9733971e8a2197820498bb12fb83e95ebee77daa",
+          "empalme": "6f8339caa5153cc0c9ae45fb57526d6c7b82b46fd2920e459ef6f7de2cd62ae2"
+        }
+      }
+    },
+    "B02.03": {
+      "estado": "pendiente",
+      "desde": 1056,
+      "hasta": 1248
+    },
+    "B02.04": {
+      "estado": "pendiente",
+      "desde": 1248,
+      "hasta": 1488
+    },
+    "B02.05": {
+      "estado": "pendiente",
+      "desde": 1488,
+      "hasta": 1680
+    },
+    "B02.06": {
+      "estado": "pendiente",
+      "desde": 1680,
+      "hasta": 1920
+    },
+    "B02.07": {
+      "estado": "pendiente",
+      "desde": 1920,
+      "hasta": 2160
+    },
+    "B03.01": {
+      "estado": "pendiente",
+      "desde": 2160,
+      "hasta": 2352
+    },
+    "B03.02": {
+      "estado": "pendiente",
+      "desde": 2352,
+      "hasta": 2544
+    },
+    "B03.03": {
+      "estado": "pendiente",
+      "desde": 2544,
+      "hasta": 2760
+    },
+    "B03.04": {
+      "estado": "pendiente",
+      "desde": 2760,
+      "hasta": 2952
+    },
+    "B03.05": {
+      "estado": "pendiente",
+      "desde": 2952,
+      "hasta": 3192
+    },
+    "B03.06": {
+      "estado": "pendiente",
+      "desde": 3192,
+      "hasta": 3384
+    },
+    "B03.07": {
+      "estado": "pendiente",
+      "desde": 3384,
+      "hasta": 3600
+    },
+    "B04.01": {
+      "estado": "pendiente",
+      "desde": 3600,
+      "hasta": 3792
+    },
+    "B04.02": {
+      "estado": "pendiente",
+      "desde": 3792,
+      "hasta": 4008
+    },
+    "B04.03": {
+      "estado": "pendiente",
+      "desde": 4008,
+      "hasta": 4200
+    },
+    "B04.04": {
+      "estado": "pendiente",
+      "desde": 4200,
+      "hasta": 4416
+    },
+    "B04.05": {
+      "estado": "pendiente",
+      "desde": 4416,
+      "hasta": 4632
+    },
+    "B04.06": {
+      "estado": "pendiente",
+      "desde": 4632,
+      "hasta": 4824
+    },
+    "B04.07": {
+      "estado": "pendiente",
+      "desde": 4824,
+      "hasta": 5040
+    },
+    "B05.01": {
+      "estado": "pendiente",
+      "desde": 5040,
+      "hasta": 5232
+    },
+    "B05.02": {
+      "estado": "pendiente",
+      "desde": 5232,
+      "hasta": 5448
+    },
+    "B05.03": {
+      "estado": "pendiente",
+      "desde": 5448,
+      "hasta": 5640
+    },
+    "B05.04": {
+      "estado": "pendiente",
+      "desde": 5640,
+      "hasta": 5856
+    },
+    "B05.05": {
+      "estado": "pendiente",
+      "desde": 5856,
+      "hasta": 6072
+    },
+    "B05.06": {
+      "estado": "pendiente",
+      "desde": 6072,
+      "hasta": 6264
+    },
+    "B05.07": {
+      "estado": "pendiente",
+      "desde": 6264,
+      "hasta": 6480
+    },
+    "B06.01": {
+      "estado": "pendiente",
+      "desde": 6480,
+      "hasta": 6696
+    },
+    "B06.02": {
+      "estado": "pendiente",
+      "desde": 6696,
+      "hasta": 6888
+    },
+    "B06.03": {
+      "estado": "pendiente",
+      "desde": 6888,
+      "hasta": 7104
+    },
+    "B06.04": {
+      "estado": "pendiente",
+      "desde": 7104,
+      "hasta": 7296
+    },
+    "B06.05": {
+      "estado": "pendiente",
+      "desde": 7296,
+      "hasta": 7488
+    },
+    "B06.06": {
+      "estado": "pendiente",
+      "desde": 7488,
+      "hasta": 7704
+    }
+  },
+  "operaciones": {
+    "B02.01-V01": {
+      "tipo": "resultado",
+      "bloque": "B02",
+      "unidad": "B02.01",
+      "id": "B02.01-V01",
+      "permiso": "Chris autorizó una sola escena B02.01, 18 créditos de Flow y hasta 1 MXN para Google TTS. Dos versiones de la misma imagen.",
+      "modelo": "Flow · Omni 1.2 Flash",
+      "solicitud": "bloques/B02/B02.01-V01/solicitud.json",
+      "reserva_mxn": 0,
+      "reserva_creditos_flow": 18,
+      "nota": "Único envío a las 09:41:56 CST del 31/12/26, 985 a 967 a las 09:42 CST según el operador. Original 720p descargado. Sin voces seleccionables por ID.",
+      "utc": "2026-12-31T15:43:15.639858+00:00",
+      "huellas": {
+        "archivo": "d1ee0017afaee6e98403b66c534b94c4deb0625dac3141ccf480ca935886b1af"
+      },
+      "estado": "recibido",
+      "estimado_mxn": 0,
+      "archivo": "bloques/B02/B02.01-V01/E03-B02.01-Flow.mp4",
+      "proveedor_id": "3143b849-62f4-4a0e-b801-d6be5fafe9d4",
+      "variacion_creditos_flow": -18,
+      "saldo_antes": 985,
+      "saldo_despues": 967
+    },
+    "B02.01.R1-T01": {
+      "tipo": "resultado",
+      "bloque": "B02",
+      "id": "B02.01.R1-T01",
+      "nota": "Estimación con tarifas y cambio de B01, no liquidado.",
+      "unidad": "B02.01.R1",
+      "permiso": "Chris autorizó hasta 1 MXN para ambas voces de B02.01",
+      "modelo": "gemini-3.8-flash-tts",
+      "solicitud": "bloques/B02/B02.01.R1-T01/solicitud.json",
+      "reserva_mxn": 0.5,
+      "utc": "2026-12-31T15:43:34.929496+00:00",
+      "huellas": {
+        "archivo": "5227002643a9a66798b4e301a1def4a63645b35cfc8783e0f5639330664b5ff5"
+      },
+      "estado": "recibido",
+      "estimado_mxn": 0.00185,
+      "archivo": "bloques/B02/B02.01.R1-T01/Ana.wav",
+      "proveedor_id": "v1_ChdJSGcyYThLRU9mdmp6N0lQbTVIYXdBaxIXSUhnMmE4S0VPZnZqejdJUG01SGF3QWs"
+    },
+    "B02.01.R2-T01": {
+      "tipo": "resultado",
+      "bloque": "B02",
+      "id": "B02.01.R2-T01",
+      "nota": "Estimación con tarifas y cambio de B01, no liquidado.",
+      "unidad": "B02.01.R2",
+      "permiso": "Chris autorizó hasta 1 MXN para ambas voces de B02.01",
+      "modelo": "gemini-3.8-flash-tts",
+      "solicitud": "bloques/B02/B02.01.R2-T01/solicitud.json",
+      "reserva_mxn": 0.5,
+      "utc": "2026-12-31T15:43:38.638221+00:00",
+      "huellas": {
+        "archivo": "bdc5f7a91e22817cb5e00bec974d147409dc6142828919c7a6d6c939b3fc3791"
+      },
+      "estado": "recibido",
+      "estimado_mxn": 0.01233,
+      "archivo": "bloques/B02/B02.01.R2-T01/Leo.wav",
+      "proveedor_id": "v1_ChdKSGcyYTRMdURiTHJ6N0lQek1tbW1RURIXSkhnMmE0THVEYkxyejdJUHpNbW1tUVE"
+    },
+    "B02.01.R2-T02": {
+      "tipo": "resultado",
+      "bloque": "B02",
+      "id": "B02.01.R2-T02",
+      "nota": "Estimación con tarifas y cambio de B01, no liquidado.",
+      "unidad": "B02.01.R2",
+      "permiso": "Chris autorizó hasta 1 MXN para ambas voces de B02.01",
+      "modelo": "gemini-3.8-flash-tts",
+      "solicitud": "bloques/B02/B02.01.R2-T02/solicitud.json",
+      "reserva_mxn": 0.5,
+      "utc": "2026-12-31T15:46:16.032494+00:00",
+      "huellas": {
+        "archivo": "deb13b6e6b8dba8536f39bde56a6bd23fc5bb6e614f21d4b17d67834965e146b"
+      },
+      "estado": "recibido",
+      "estimado_mxn": 0.01359,
+      "archivo": "bloques/B02/B02.01.R2-T02/Leo.wav",
+      "proveedor_id": "v1_ChZ3WGcyYTRDTEk4T2RxdHNQNjRteWNREhZ3WGcyYTRDTEk4T2RxdHNQNjRteWNR"
+    },
+    "B02.02-V01": {
+      "tipo": "resultado",
+      "bloque": "B02",
+      "unidad": "B02.02",
+      "id": "B02.02-V01",
+      "permiso": "Encargo de Chris en Google Flow. B02.02 a B02.04 con audio nativo. Una salida por toma.",
+      "modelo": "Omni 1.2 Flash 720p 16:9 x1",
+      "solicitud": "bloques/B02/B02.02-V01/prompt-en.txt",
+      "reserva_mxn": 0,
+      "reserva_creditos_flow": 24,
+      "saldo_antes": 967,
+      "nota": "Envío único 10:35:10 CST. Extensión de B02.01 a 14 s, saldo a las 10:35:20.",
+      "utc": "2026-12-31T16:36:44.046175+00:00",
+      "huellas": {
+        "archivo": "6096953403bb247a1729ca54364cb6707bfee4474d2c66ba52446d7569f88808"
+      },
+      "estado": "recibido",
+      "estimado_mxn": 0,
+      "archivo": "bloques/B02/B02.02-V01/original.mp4",
+      "proveedor_id": "3143b849-62f4-4a0e-b801-d6be5fafe9d4/rev2",
+      "variacion_creditos_flow": -24,
+      "saldo_despues": 943
+    }
+  },
+  "cierres": {},
+  "cuota_y_saldo_por_bloque": {
+    "B02": {
+      "tipo": "corte",
+      "bloque": "B02",
+      "cuota_pct": null,
+      "saldo_mxn": null,
+      "saldo_flow_creditos": 967,
+      "nota": "31/12/2026. Prueba única B02.01 completa. Saldo observado Flow 967 a las 09:42 CST. Google TTS estimado 0.02777 MXN, sin lectura actual de saldo en pesos ni de cuota de Codex. Escuchar los dos vídeos y esperar elección de Chris. No generar B02.02 ni reintentar.",
+      "utc": "2026-12-31T15:47:58.678718+00:00",
+      "huellas": {}
+    }
+  },
+  "eventos": 15
+}

@@ -1,0 +1,11 @@
+{
+  "estado": "Alternativas de preparación. Consultar el registro para verificar si se efectuó algún envío.",
+  "base": "imagen-en.txt",
+  "solo_flow": "Offscreen dialogue in natural Mexican Spanish, Mexico City. At 0.25s Ana, a mature woman with a warm clear middle register, calm and precise, gently cues her friend: \"Ahí va.\" Pause. At 2.65s Leo, a 33-year-old man with a warm slightly textured mid-low voice, mildly disappointed and leaning in, answers: \"¿Ya? Apenas se ve.\" Understated close conversational speech. No other words or voices. Hold the last second in silence.",
+  "con_voces_B01": "Location sound only. No dialogue, speech, singing, voices or narration.",
+  "voz_fuera_de_campo": [
+    "B02.01.R1 · es-419-assistant-6",
+    "B02.01.R2 · es-419-concierge-8"
+  ],
+  "nota": "Fotogramas no muestra selector de voces. La búsqueda de Concierge y Assistant en Ingredientes no devolvió resultados."
+}

@@ -1,0 +1,81 @@
+id	actor	modo	inicio_s	fin_s	voz	texto
+B01.02.R1	Leo	en cuadro	3.35	5.12	TTS histórico · es-419-concierge-8	Ana, ¿ese soy yo?
+B01.03.R1	Ana	en cuadro	5.7	6.4	TTS histórico · es-419-assistant-6	Sí.
+B01.04.R1	Leo	en cuadro	7.52	10.29	TTS histórico · es-419-concierge-8	Pero si yo me bajé de esa nave antes del despegue.
+B01.06.R1	Leo	fuera de campo	11.13	13.08	TTS histórico · es-419-concierge-8	Esa nave explotó.
+B01.07.R1	Ana	en cuadro	16.2	18.56	TTS histórico · es-419-assistant-6	¿Y si en otro mundo te quedaste a bordo?
+B01.07.R2	Leo	en cuadro	19.06	20.35	TTS histórico · es-419-concierge-8	Pues ahí me morí.
+B01.07.R3	Ana	en cuadro	21.98	24.42	TTS histórico · es-419-assistant-6	¿Y si en ese mundo la nave no explotó?
+B01.08.R1	Ana	fuera de campo	25.4	27.05	TTS histórico · es-419-assistant-6	¿Ves esas dos rendijas?
+B01.08.R2	Ana	fuera de campo	27.49	29.8	TTS histórico · es-419-assistant-6	Vamos a mandar un solo fotón.
+B02.01.R1	Ana	fuera de campo	30.25	31.35	Nativa Flow / Omni	Ahí va.
+B02.01.R2	Leo	fuera de campo	32.65	34.95	Nativa Flow / Omni	¿Ya? Apenas se ve.
+B02.02.R1	Ana	fuera de campo	36.2	40.0	Nativa Flow / Omni	Cada punto marca dónde llegó un fotón. Va otro.
+B02.02.R2	Leo	fuera de campo	40.4	43.6	Nativa Flow / Omni	Ni cerquita. A ver, mándalos más rápido.
+B02.03.R1	Leo	en cuadro	44.15	47.65	Nativa Flow / Omni	Dos rendijas. Apuesto a que salen dos rayas.
+B02.03.R2	Ana	en cuadro	48.05	51.45	Nativa Flow / Omni	Van de uno en uno. Voy a adelantar la película.
+B02.04.R1	Leo	fuera de campo	53.25	55.3	Nativa Flow / Omni	Una, dos, tres…
+B02.04.R2	Leo	fuera de campo	56.1	59.8	Nativa Flow / Omni	Oye, ¿de dónde salieron todas esas franjas?
+B02.05.R1	Ana	fuera de campo	62.15	65.55	Nativa Flow / Omni	Fíjate aquí, donde casi no cayó ninguno.
+B02.05.R2	Ana	fuera de campo	65.95	69.45	Nativa Flow / Omni	Si tapo una rendija, ¿qué esperas que pase?
+B02.06.R1	Leo	fuera de campo	70.15	73.45	Nativa Flow / Omni	Pues si le quitas un camino, llegan menos.
+B02.06.R2	Ana	fuera de campo	73.85	76.4	Nativa Flow / Omni	¿En toda la pantalla o aquí?
+B02.06.R3	Leo	fuera de campo	76.85	78.95	Nativa Flow / Omni	Aquí también. ¿O no?
+B02.07.R1	Leo	fuera de campo	80.45	83.3	Nativa Flow / Omni	¡Llegaron más! ¿Con una sola abierta?
+B02.07.R2	Ana	fuera de campo	83.85	87.2	Nativa Flow / Omni	En ese lugar, sí. Y esperamos el mismo tiempo.
+B02.07.R3	Leo	fuera de campo	87.45	89.85	Nativa Flow / Omni	¿Qué les estorbaba antes?
+B03.01.R1	Ana	en cuadro	90.15	93.15	Nativa Flow / Omni	Las dos posibilidades de llegar ahí.
+B03.01.R2	Leo	en cuadro	93.65	97.7	Nativa Flow / Omni	Pero me dijiste que iba un fotón a la vez.
+B03.02.R1	Ana	fuera de campo	98.08	101.3	Nativa Flow / Omni	Sí. Para calcular dónde puede caer,
+B03.02.R2	Ana	fuera de campo	101.4	105.75	Nativa Flow / Omni	sumas las amplitudes de los dos caminos. Se comportan como ondas.
+B03.03.R1	Leo	en cuadro	106.1	109.3	Nativa Flow / Omni	Y ahí, ¿una cancela a la otra?
+B03.03.R2	Ana	en cuadro	109.6	114.3	Nativa Flow / Omni	Exacto. En otros lugares se refuerzan. Eso es interferencia.
+B03.04.R1	Leo	fuera de campo	115.15	118.05	Nativa Flow / Omni	¿Y cómo averiguo por cuál pasó?
+B03.04.R2	Ana	fuera de campo	118.25	122.8	Nativa Flow / Omni	Podemos marcar cada camino con una polarización distinta.
+B03.05.R1	Ana	fuera de campo	123.18	127.8	Nativa Flow / Omni	Ahora puedes distinguirlos. Mira lo que pasó con las franjas.
+B03.05.R2	Leo	en cuadro	128.2	132.6	Nativa Flow / Omni	Se borraron. A ver… ¿y si cierro los ojos?
+B03.06.R1	Ana	en cuadro	133.1	135.35	Nativa Flow / Omni	Puedes hasta salirte del cine.
+B03.06.R2	Ana	en cuadro	135.75	140.75	Nativa Flow / Omni	Mientras la luz lleve esa pista, da igual si alguien la lee.
+B03.07.R1	Ana	fuera de campo	141.12	145.2	Nativa Flow / Omni	Alineo los filtros, repito la prueba… y regresan.
+B03.07.R2	Leo	fuera de campo	147.0	149.6	Nativa Flow / Omni	Espera. Regresa tantito el sonido.
+B04.01.R1	Leo	en cuadro	152.45	154.75	Nativa Flow / Omni	Eso lo hacía mi hermana.
+B04.01.R2	Ana	fuera de campo	155.15	157.65	Nativa Flow / Omni	Venía en la grabación que me diste.
+B04.02.R1	Leo	en cuadro	158.1	162.45	Nativa Flow / Omni	Inés era la comandante. Así me preguntaba si la oía.
+B04.02.R2	Leo	en cuadro	162.85	166.65	Nativa Flow / Omni	Ana… ¿de dónde sacaste las imágenes?
+B04.03.R1	Ana	en cuadro	167.1	171.2	Nativa Flow / Omni	Las hice yo. Del vuelo sólo tenemos el audio.
+B04.03.R2	Leo	en cuadro	171.52	174.85	Nativa Flow / Omni	Entonces, ¿por qué me hablaste de otro mundo?
+B04.04.R1	Ana	en cuadro	175.12	179.85	Nativa Flow / Omni	Porque hay una interpretación de la física cuántica que se llama «muchos mundos».
+B04.04.R2	Leo	fuera de campo	180.12	183.6	Nativa Flow / Omni	¿Y las franjas demuestran que existen?
+B04.05.R1	Ana	fuera de campo	184.08	187.1	Nativa Flow / Omni	No. Otras interpretaciones predicen las mismas franjas.
+B04.05.R2	Ana	fuera de campo	187.28	192.8	Nativa Flow / Omni	Imagínate que un fotón puede activar una de estas dos lámparas.
+B04.06.R1	Leo	fuera de campo	193.1	196.43	Nativa Flow / Omni	En una versión se prende la izquierda…
+B04.06.R2	Ana	fuera de campo	196.48	200.72	Nativa Flow / Omni	Y en otra, la derecha. Cada resultado deja su propio registro.
+B04.07.R1	Leo	en cuadro	201.1	204.4	Nativa Flow / Omni	¿Y yo también soy parte del registro?
+B04.07.R2	Ana	en cuadro	204.65	209.65	Nativa Flow / Omni	Sí. En cada rama, una versión tuya recuerda haber visto una sola luz.
+B05.01.R1	Leo	en cuadro	210.12	213.5	Nativa Flow / Omni	Entonces puede haber una rama donde Inés aterrizó.
+B05.01.R2	Ana	en cuadro	213.75	217.8	Nativa Flow / Omni	Si era posible. No sabemos si la falla se podía evitar.
+B05.02.R1	Leo	fuera de campo	218.18	222.42	Nativa Flow / Omni	Pero si una versión de ella sobrevivió, ésa sí puede contarlo.
+B05.02.R2	Leo	fuera de campo	222.65	226.72	Nativa Flow / Omni	La que murió nunca va a decir «me morí».
+B05.03.R1	Leo	en cuadro	227.1	230.84	Nativa Flow / Omni	¿Y si para ella siempre hay un aterrizaje?
+B05.03.R2	Ana	en cuadro	231.1	234.85	Nativa Flow / Omni	A esa conjetura le dicen inmortalidad cuántica.
+B05.04.R1	Ana	fuera de campo	235.12	237.7	Nativa Flow / Omni	Piensa en las grabaciones de tierra.
+B05.04.R2	Ana	fuera de campo	237.95	243.67	Nativa Flow / Omni	Si sólo guardas grabaciones de aterrizajes, ¿cuántas explosiones vas a oír?
+B05.05.R1	Leo	en cuadro	244.16	244.93	Nativa Flow / Omni	Ninguna.
+B05.05.R2	Leo	en cuadro	246.05	249.3	Nativa Flow / Omni	Pero eso no hace más seguro el vuelo.
+B05.05.R3	Ana	fuera de campo	249.66	252.78	Nativa Flow / Omni	Ni garantiza que ella vaya a sobrevivir.
+B05.06.R1	Leo	en cuadro	253.08	256.46	Nativa Flow / Omni	¿Y si su conciencia pasa a la rama donde vive?
+B05.06.R2	Ana	en cuadro	256.75	260.85	Nativa Flow / Omni	No tenemos evidencia de que pueda saltar de una rama a otra.
+B05.07.R1	Leo	en cuadro	261.18	264.33	Nativa Flow / Omni	Le guardé este lugar. Qué tontería.
+B05.07.R2	Ana	en cuadro	265.15	269.36	Nativa Flow / Omni	Leo… ¿alguna vez escuchaste la cinta hasta el final?
+B06.01.R1	Leo	en cuadro	270.15	273.3	Nativa Flow / Omni	Siempre la paro después de esos golpes.
+B06.01.R2	Leo	en cuadro	273.9	278.42	Nativa Flow / Omni	Ese día yo estaba en tierra. Y no me acuerdo si le contesté.
+B06.02.R1	Ana	en cuadro	279.15	281.72	Nativa Flow / Omni	¿Quieres que me quede?
+B06.02.R2	Leo	en cuadro	282.14	284.25	Nativa Flow / Omni	Sí. Yo le doy.
+B06.04.R1	Ana	fuera de campo	296.1	298.05	Nativa Flow / Omni	¿Reconoces ese ruido?
+B06.04.R2	Leo	en cuadro	298.6	303.55	Nativa Flow / Omni	La consola de madera. La de mi estación. Ése soy yo.
+B06.05.R1	Leo	en cuadro	304.18	306.65	Nativa Flow / Omni	¿Crees que alcanzó a oírme?
+B06.05.R2	Ana	en cuadro	307.45	308.52	Nativa Flow / Omni	No sé.
+B06.05.R3	Ana	en cuadro	309.1	311.75	Nativa Flow / Omni	Pero sí le contestaste.
+B06.06.R1	Leo	en cuadro	312.2	313.9	Nativa Flow / Omni	¿La ponemos otra vez?
+B06.06.R2	Ana	en cuadro	314.26	315.7	Nativa Flow / Omni	¿La película?
+B06.06.R3	Leo	en cuadro	316.35	318.65	Nativa Flow / Omni	No. La parte que me perdí.

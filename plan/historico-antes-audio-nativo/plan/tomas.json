@@ -1,0 +1,1578 @@
+[
+  {
+    "id": "B01.01",
+    "bloque": "B01",
+    "desde": 0,
+    "hasta": 54,
+    "accion": "La luz tiembla en la cara de Leo. Lleva el traje marfil, sin casco. Está sujeto en una cápsula.",
+    "sonido": "Vibración y arnés.",
+    "fuente": {
+      "id": "E03-P01",
+      "archivo": "originales/B.mp4",
+      "desde": 0,
+      "hasta": 54
+    },
+    "dialogos": []
+  },
+  {
+    "id": "B01.02",
+    "bloque": "B01",
+    "desde": 54,
+    "hasta": 127,
+    "accion": "Leo se inclina en la butaca del cine y busca los ojos de Ana.",
+    "sonido": "Aspiración breve, proyector.",
+    "fuente": {
+      "id": "E03-P02",
+      "archivo": "originales/A.mp4",
+      "desde": 0,
+      "hasta": 73
+    },
+    "dialogos": [
+      {
+        "id": "B01.02.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 3.35,
+        "fin_s": 5.12,
+        "voz": "es-419-concierge-8",
+        "texto": "Ana, ¿ese soy yo?",
+        "estilo_en": "",
+        "intencion": ""
+      }
+    ]
+  },
+  {
+    "id": "B01.03",
+    "bloque": "B01",
+    "desde": 127,
+    "hasta": 169,
+    "accion": "Ana lo mira y baja los párpados.",
+    "sonido": "Motor distante.",
+    "fuente": {
+      "id": "E03-P03",
+      "archivo": "originales/A.mp4",
+      "desde": 73,
+      "hasta": 115
+    },
+    "dialogos": [
+      {
+        "id": "B01.03.R1",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 5.7,
+        "fin_s": 6.4,
+        "voz": "es-419-assistant-6",
+        "texto": "Sí.",
+        "estilo_en": "",
+        "intencion": ""
+      }
+    ]
+  },
+  {
+    "id": "B01.04",
+    "bloque": "B01",
+    "desde": 169,
+    "hasta": 245,
+    "accion": "Leo protesta y se vuelve hacia la pantalla.",
+    "sonido": "Respaldo y tela.",
+    "fuente": {
+      "id": "E03-P04",
+      "archivo": "originales/A.mp4",
+      "desde": 115,
+      "hasta": 191
+    },
+    "dialogos": [
+      {
+        "id": "B01.04.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 7.52,
+        "fin_s": 10.29,
+        "voz": "es-419-concierge-8",
+        "texto": "Pero si yo me bajé de esa nave antes del despegue.",
+        "estilo_en": "",
+        "intencion": ""
+      }
+    ]
+  },
+  {
+    "id": "B01.05",
+    "bloque": "B01",
+    "desde": 245,
+    "hasta": 270,
+    "accion": "Regreso al plano de ambos. Leo ve venir el desenlace.",
+    "sonido": "Su voz se adelanta al siguiente corte.",
+    "fuente": {
+      "id": "E03-P05",
+      "archivo": "originales/A.mp4",
+      "desde": 191,
+      "hasta": 216
+    },
+    "dialogos": []
+  },
+  {
+    "id": "B01.06",
+    "bloque": "B01",
+    "desde": 270,
+    "hasta": 372,
+    "accion": "Un marco oculta la cabina. La nave estalla sobre las nubes.",
+    "sonido": "Motor y golpe grave.",
+    "fuente": {
+      "id": "E03-P06",
+      "archivo": "originales/B.mp4",
+      "desde": 66,
+      "hasta": 168
+    },
+    "dialogos": [
+      {
+        "id": "B01.06.R1",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 11.13,
+        "fin_s": 13.08,
+        "voz": "es-419-concierge-8",
+        "texto": "Esa nave explotó.",
+        "estilo_en": "",
+        "intencion": ""
+      }
+    ]
+  },
+  {
+    "id": "B01.07",
+    "bloque": "B01",
+    "desde": 372,
+    "hasta": 600,
+    "accion": "Ana le propone otro desenlace. A Leo se le borra la sonrisa.",
+    "sonido": "Vuelve el proyector.",
+    "fuente": {
+      "id": "E03-P07",
+      "archivo": "originales/C.mp4",
+      "desde": 252,
+      "hasta": 480
+    },
+    "dialogos": [
+      {
+        "id": "B01.07.R1",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 16.2,
+        "fin_s": 18.56,
+        "voz": "es-419-assistant-6",
+        "texto": "¿Y si en otro mundo te quedaste a bordo?",
+        "estilo_en": "",
+        "intencion": ""
+      },
+      {
+        "id": "B01.07.R2",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 19.06,
+        "fin_s": 20.35,
+        "voz": "es-419-concierge-8",
+        "texto": "Pues ahí me morí.",
+        "estilo_en": "",
+        "intencion": ""
+      },
+      {
+        "id": "B01.07.R3",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 21.98,
+        "fin_s": 24.42,
+        "voz": "es-419-assistant-6",
+        "texto": "¿Y si en ese mundo la nave no explotó?",
+        "estilo_en": "",
+        "intencion": ""
+      }
+    ]
+  },
+  {
+    "id": "B01.08",
+    "bloque": "B01",
+    "desde": 600,
+    "hasta": 720,
+    "accion": "La rueda descubre la placa en la cabina de proyección. Avance hasta las dos rendijas.",
+    "sonido": "Trinquete y motor.",
+    "fuente": {
+      "id": "E03-P08",
+      "archivo": "originales/D.mp4",
+      "desde": 0,
+      "hasta": 120
+    },
+    "dialogos": [
+      {
+        "id": "B01.08.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 25.4,
+        "fin_s": 27.05,
+        "voz": "es-419-assistant-6",
+        "texto": "¿Ves esas dos rendijas?",
+        "estilo_en": "",
+        "intencion": ""
+      },
+      {
+        "id": "B01.08.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 27.49,
+        "fin_s": 29.8,
+        "voz": "es-419-assistant-6",
+        "texto": "Vamos a mandar un solo fotón.",
+        "estilo_en": "",
+        "intencion": ""
+      }
+    ]
+  },
+  {
+    "id": "B02.01",
+    "bloque": "B02",
+    "desde": 720,
+    "hasta": 864,
+    "lugar": "placa",
+    "accion": "Partir del último cuadro de la apertura. Una leva se suelta. El canto del latón tapa el objetivo y descubre un único punto fijo en la emulsión oscura.",
+    "sonido": "Cesa el motor grande. Un clic seco a la derecha. Un segundo para buscar el punto.",
+    "direccion_en": "Begin on the exact supplied slit close-up. Slide right behind the solid brass carriage, wiping into a macro of a black glass detector in a brass frame. One pinprick of ivory light appears off center and remains fixed. No visible photon in flight.",
+    "dialogos": [
+      {
+        "id": "B02.01.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 30.25,
+        "fin_s": 31.35,
+        "voz": "es-419-assistant-6",
+        "texto": "Ahí va.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Give him a tiny cue. Target 1.10 seconds.",
+        "intencion": "Give him a tiny cue."
+      },
+      {
+        "id": "B02.01.R2",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 32.65,
+        "fin_s": 34.95,
+        "voz": "es-419-concierge-8",
+        "texto": "¿Ya? Apenas se ve.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Mildly disappointed, leaning closer. Target 2.30 seconds.",
+        "intencion": "Mildly disappointed, leaning closer."
+      }
+    ],
+    "referencias": [],
+    "raccord": "revision/fin-E03-La-funcion-que-me-perdi-MX.png",
+    "prompt_en": "6 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Macro practical photography in the dark projection booth. Brushed black vertical metal plate with two thin vertical slits, ivory backlight, burgundy drape left and brass mechanism right. Never show a flying particle. Begin on the exact supplied slit close-up. Slide right behind the solid brass carriage, wiping into a macro of a black glass detector in a brass frame. One pinprick of ivory light appears off center and remains fixed. No visible photon in flight. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B02.02",
+    "bloque": "B02",
+    "desde": 864,
+    "hasta": 1056,
+    "lugar": "visor",
+    "accion": "Dos remaches delimitan el vidrio. Nuevos impactos se fijan en posiciones distintas. La cámara se acerca hasta que un remache queda junto al borde izquierdo.",
+    "sonido": "Tres tics separados, luego silencio bajo la última frase.",
+    "direccion_en": "Macro of the same empty mechanical detector gate. Lock the camera after a short push. Retain the first dot. Scatter a few more isolated, persistent pinpricks one at a time. Keep the two brass rivets and glass reflections perfectly still.",
+    "dialogos": [
+      {
+        "id": "B02.02.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 36.2,
+        "fin_s": 40.0,
+        "voz": "es-419-assistant-6",
+        "texto": "Cada punto marca dónde llegó un fotón. Va otro.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Plain, slightly playful on the last words. Target 3.80 seconds.",
+        "intencion": "Plain, slightly playful on the last words."
+      },
+      {
+        "id": "B02.02.R2",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 40.4,
+        "fin_s": 43.6,
+        "voz": "es-419-concierge-8",
+        "texto": "Ni cerquita. A ver, mándalos más rápido.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Lean into the challenge, friendly. Target 3.20 seconds.",
+        "intencion": "Lean into the challenge, friendly."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B02.01 · vidrio al final",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Black glass photon counting display set in a physical brass gate with two fixed brass rivets, one at each edge. Shallow angle reflections, burgundy velvet surround. All counts are tiny persistent ivory dots in the plane of the glass. No interface. Macro of the same empty mechanical detector gate. Lock the camera after a short push. Retain the first dot. Scatter a few more isolated, persistent pinpricks one at a time. Keep the two brass rivets and glass reflections perfectly still. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B02.03",
+    "bloque": "B02",
+    "desde": 1056,
+    "hasta": 1248,
+    "lugar": "sala",
+    "accion": "Leo sigue los impactos con los ojos. Levanta dos dedos y los alinea con las rendijas. Ana le baja suavemente la mano para que pueda ver.",
+    "sonido": "La uña de Leo roza la manga. Acelera el tren de impulsos.",
+    "direccion_en": "Frontal two-shot in their original seats. Leo raises two fingers at arm's length as if measuring the projected image. Ana gently guides his wrist down while watching the screen. Never obstruct a speaking mouth. Finish with both looking up.",
+    "dialogos": [
+      {
+        "id": "B02.03.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 44.15,
+        "fin_s": 47.65,
+        "voz": "es-419-concierge-8",
+        "texto": "Dos rendijas. Apuesto a que salen dos rayas.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A small bet between friends. Target 3.50 seconds.",
+        "intencion": "A small bet between friends."
+      },
+      {
+        "id": "B02.03.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 48.05,
+        "fin_s": 51.45,
+        "voz": "es-419-assistant-6",
+        "texto": "Van de uno en uno. Voy a adelantar la película.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. A little amused. Keep it quick. Target 3.40 seconds.",
+        "intencion": "A little amused. Keep it quick."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Keep warm sconces and a subtle projector flicker. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Frontal two-shot in their original seats. Leo raises two fingers at arm's length as if measuring the projected image. Ana gently guides his wrist down while watching the screen. Never obstruct a speaking mouth. Finish with both looking up. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.15-3.65s Leo (A small bet between friends.) “Dos rendijas. Apuesto a que salen dos rayas.” 4.05-7.45s Ana (A little amused. Keep it quick.) “Van de uno en uno. Voy a adelantar la película.”"
+  },
+  {
+    "id": "B02.04",
+    "bloque": "B02",
+    "desde": 1248,
+    "hasta": 1488,
+    "lugar": "visor",
+    "accion": "El tiempo se comprime en tres insertos del mismo encuadre. Cientos de puntos, luego miles. Emergen varias franjas verticales con un máximo central claro. Sostener dos segundos.",
+    "sonido": "Los tics se funden en un traqueteo, que se corta al distinguirse las franjas.",
+    "direccion_en": "Locked frontal macro time lapse of the same physical detector. Persistent ivory points accumulate individually into multiple parallel bright fringes separated by nearly empty vertical lanes. Brightest central fringe, weaker edges. The picture consists entirely of discrete dots, never solid stripes. Hold the result.",
+    "dialogos": [
+      {
+        "id": "B02.04.R1",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 53.25,
+        "fin_s": 55.3,
+        "voz": "es-419-concierge-8",
+        "texto": "Una, dos, tres…",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Begin confidently, then lose count. Target 2.05 seconds.",
+        "intencion": "Begin confidently, then lose count."
+      },
+      {
+        "id": "B02.04.R2",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 56.1,
+        "fin_s": 59.8,
+        "voz": "es-419-concierge-8",
+        "texto": "Oye, ¿de dónde salieron todas esas franjas?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Genuine delight overtaken by confusion. Target 3.70 seconds.",
+        "intencion": "Genuine delight overtaken by confusion."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B02.02 · mismo visor",
+    "prompt_en": "10 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Black glass photon counting display set in a physical brass gate with two fixed brass rivets, one at each edge. Shallow angle reflections, burgundy velvet surround. All counts are tiny persistent ivory dots in the plane of the glass. No interface. Locked frontal macro time lapse of the same physical detector. Persistent ivory points accumulate individually into multiple parallel bright fringes separated by nearly empty vertical lanes. Brightest central fringe, weaker edges. The picture consists entirely of discrete dots, never solid stripes. Hold the result. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B02.05",
+    "bloque": "B02",
+    "desde": 1488,
+    "hasta": 1680,
+    "lugar": "visor",
+    "accion": "La punta de una aguja de latón señala el centro de una franja oscura, a la derecha del máximo. Queda fija por fuera del vidrio.",
+    "sonido": "Roce del carro. La uña golpea una vez el marco.",
+    "direccion_en": "Track the tip of a fine brass pointer coming to rest just outside the glass, indicating the first dark minimum to the right of the central bright fringe. Hold on the nearly empty strip among the dense dots. Do not touch or move the glass.",
+    "dialogos": [
+      {
+        "id": "B02.05.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 62.15,
+        "fin_s": 65.55,
+        "voz": "es-419-assistant-6",
+        "texto": "Fíjate aquí, donde casi no cayó ninguno.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Direct his gaze with quiet precision. Target 3.40 seconds.",
+        "intencion": "Direct his gaze with quiet precision."
+      },
+      {
+        "id": "B02.05.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 65.95,
+        "fin_s": 69.45,
+        "voz": "es-419-assistant-6",
+        "texto": "Si tapo una rendija, ¿qué esperas que pase?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Invite a prediction, smiling slightly. Target 3.50 seconds.",
+        "intencion": "Invite a prediction, smiling slightly."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B02.04 · conservar franjas",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Black glass photon counting display set in a physical brass gate with two fixed brass rivets, one at each edge. Shallow angle reflections, burgundy velvet surround. All counts are tiny persistent ivory dots in the plane of the glass. No interface. Track the tip of a fine brass pointer coming to rest just outside the glass, indicating the first dark minimum to the right of the central bright fringe. Hold on the nearly empty strip among the dense dots. Do not touch or move the glass. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B02.06",
+    "bloque": "B02",
+    "desde": 1680,
+    "hasta": 1920,
+    "lugar": "placa",
+    "accion": "El obturador cubre sólo la rendija derecha. Una rueda gira y cambia el vidrio por otro limpio. Primeros puntos alrededor de la aguja inmóvil.",
+    "sonido": "Chasquido de persiana, corredera, dos clics muy juntos.",
+    "direccion_en": "Three precise live action inserts. A black shutter covers the right slit only. A brass carousel advances a fresh blank glass plate into the same gate. Return to the fixed pointer. Several new pinpoints appear in the previously sparse area. Maintain the same camera side.",
+    "dialogos": [
+      {
+        "id": "B02.06.R1",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 70.15,
+        "fin_s": 73.45,
+        "voz": "es-419-concierge-8",
+        "texto": "Pues si le quitas un camino, llegan menos.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Answer immediately, self-evident. Target 3.30 seconds.",
+        "intencion": "Answer immediately, self-evident."
+      },
+      {
+        "id": "B02.06.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 73.85,
+        "fin_s": 76.4,
+        "voz": "es-419-assistant-6",
+        "texto": "¿En toda la pantalla o aquí?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Soft emphasis on the last word. Target 2.55 seconds.",
+        "intencion": "Soft emphasis on the last word."
+      },
+      {
+        "id": "B02.06.R3",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 76.85,
+        "fin_s": 78.95,
+        "voz": "es-419-concierge-8",
+        "texto": "Aquí también. ¿O no?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Confidence starts to go. Target 2.10 seconds.",
+        "intencion": "Confidence starts to go."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B02.05 · aguja fija",
+    "prompt_en": "10 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Macro practical photography in the dark projection booth. Brushed black vertical metal plate with two thin vertical slits, ivory backlight, burgundy drape left and brass mechanism right. Never show a flying particle. Three precise live action inserts. A black shutter covers the right slit only. A brass carousel advances a fresh blank glass plate into the same gate. Return to the fixed pointer. Several new pinpoints appear in the previously sparse area. Maintain the same camera side. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B02.07",
+    "bloque": "B02",
+    "desde": 1920,
+    "hasta": 2160,
+    "lugar": "visor",
+    "accion": "En el vidrio nuevo crece una distribución ancha sin las franjas finas. El hueco señalado se llena. La puntera y el remache siguen donde estaban.",
+    "sonido": "Tics rápidos, un grave corto al llenarse el hueco. Dejar respirar el remate.",
+    "direccion_en": "Match the pointer and rivet positions. Show a fresh single-slit exposure with a broad central distribution of pinpoints, including many at the pointer. Same light source and exposure duration. Push closer until a small patch of actual textured glass fills the image.",
+    "dialogos": [
+      {
+        "id": "B02.07.R1",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 80.45,
+        "fin_s": 83.3,
+        "voz": "es-419-concierge-8",
+        "texto": "¡Llegaron más! ¿Con una sola abierta?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A surprised lift, no shouting. Target 2.85 seconds.",
+        "intencion": "A surprised lift, no shouting."
+      },
+      {
+        "id": "B02.07.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 83.85,
+        "fin_s": 87.2,
+        "voz": "es-419-assistant-6",
+        "texto": "En ese lugar, sí. Y esperamos el mismo tiempo.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Understate the surprise. Target 3.35 seconds.",
+        "intencion": "Understate the surprise."
+      },
+      {
+        "id": "B02.07.R3",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 87.45,
+        "fin_s": 89.85,
+        "voz": "es-419-concierge-8",
+        "texto": "¿Qué les estorbaba antes?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Lower the voice in curiosity. Target 2.40 seconds.",
+        "intencion": "Lower the voice in curiosity."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B02.06 · vidrio nuevo",
+    "prompt_en": "10 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Black glass photon counting display set in a physical brass gate with two fixed brass rivets, one at each edge. Shallow angle reflections, burgundy velvet surround. All counts are tiny persistent ivory dots in the plane of the glass. No interface. Match the pointer and rivet positions. Show a fresh single-slit exposure with a broad central distribution of pinpoints, including many at the pointer. Same light source and exposure duration. Push closer until a small patch of actual textured glass fills the image. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B03.01",
+    "bloque": "B03",
+    "desde": 2160,
+    "hasta": 2352,
+    "lugar": "sala",
+    "accion": "Ana gira hacia Leo. En sus ojos se reflejan las franjas de la primera exposición. Él sigue mirando el sitio de la aguja.",
+    "sonido": "Regresa el proyector por detrás de las butacas.",
+    "direccion_en": "Start close on Ana in three-quarter view, looking left at Leo. Keep a soft row of reflected lights in her eyes. Slowly bring Leo into focus as he turns from the projected image to her. Keep their mouths unobstructed.",
+    "dialogos": [
+      {
+        "id": "B03.01.R1",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 90.15,
+        "fin_s": 93.15,
+        "voz": "es-419-assistant-6",
+        "texto": "Las dos posibilidades de llegar ahí.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Matter of fact, then let him object. Target 3.00 seconds.",
+        "intencion": "Matter of fact, then let him object."
+      },
+      {
+        "id": "B03.01.R2",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 93.65,
+        "fin_s": 97.7,
+        "voz": "es-419-concierge-8",
+        "texto": "Pero me dijiste que iba un fotón a la vez.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Emphasis on one, a genuine objection. Target 4.05 seconds.",
+        "intencion": "Emphasis on one, a genuine objection."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Keep warm sconces and a subtle projector flicker. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Start close on Ana in three-quarter view, looking left at Leo. Keep a soft row of reflected lights in her eyes. Slowly bring Leo into focus as he turns from the projected image to her. Keep their mouths unobstructed. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.15-3.15s Ana (Matter of fact, then let him object.) “Las dos posibilidades de llegar ahí.” 3.65-7.70s Leo (Emphasis on one, a genuine objection.) “Pero me dijiste que iba un fotón a la vez.”"
+  },
+  {
+    "id": "B03.02",
+    "bloque": "B03",
+    "desde": 2352,
+    "hasta": 2544,
+    "lugar": "visor",
+    "accion": "Corte entre dos placas de prueba, una por rendija, y la primera placa de franjas. En el mismo punto hay luz en cada prueba por separado y oscuridad al abrir ambas.",
+    "sonido": "Tres posiciones del tambor. La tercera suena más baja.",
+    "direccion_en": "In the same gate rotate through three separate pre-exposed plates. Two single-slit tests have a dense patch by the fixed tip. The final double-slit plate has a dark trough there. Hold the pointer rock steady. All images are fine dot exposures on real glass.",
+    "dialogos": [
+      {
+        "id": "B03.02.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 98.08,
+        "fin_s": 101.3,
+        "voz": "es-419-assistant-6",
+        "texto": "Sí. Para calcular dónde puede caer,",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Keep the thought open across the cut. Target 3.22 seconds.",
+        "intencion": "Keep the thought open across the cut."
+      },
+      {
+        "id": "B03.02.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 101.4,
+        "fin_s": 105.75,
+        "voz": "es-419-assistant-6",
+        "texto": "sumas las amplitudes de los dos caminos. Se comportan como ondas.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Clear, conversational, little stress on amplitudes. Target 4.35 seconds.",
+        "intencion": "Clear, conversational, little stress on amplitudes."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B02.05 · misma aguja",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Black glass photon counting display set in a physical brass gate with two fixed brass rivets, one at each edge. Shallow angle reflections, burgundy velvet surround. All counts are tiny persistent ivory dots in the plane of the glass. No interface. In the same gate rotate through three separate pre-exposed plates. Two single-slit tests have a dense patch by the fixed tip. The final double-slit plate has a dark trough there. Hold the pointer rock steady. All images are fine dot exposures on real glass. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B03.03",
+    "bloque": "B03",
+    "desde": 2544,
+    "hasta": 2760,
+    "lugar": "sala",
+    "accion": "Leo enfrenta las manos a distintas alturas, las nivela y entiende. Ana apenas asiente. La cámara rodea el respaldo hasta ocultar la sala.",
+    "sonido": "Cruje el respaldo. El aire del barrido toma el lugar del motor.",
+    "direccion_en": "Gentle sideways dolly across the same seats. Leo brings his palms level in a small intuitive gesture. Ana nods once, eyes on him. An out-of-focus burgundy seat back fills the lens at the very end.",
+    "dialogos": [
+      {
+        "id": "B03.03.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 106.1,
+        "fin_s": 109.3,
+        "voz": "es-419-concierge-8",
+        "texto": "Y ahí, ¿una cancela a la otra?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Realization halfway through the question. Target 3.20 seconds.",
+        "intencion": "Realization halfway through the question."
+      },
+      {
+        "id": "B03.03.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 109.6,
+        "fin_s": 114.3,
+        "voz": "es-419-assistant-6",
+        "texto": "Exacto. En otros lugares se refuerzan. Eso es interferencia.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Land the term as the name of something already seen. Target 4.70 seconds.",
+        "intencion": "Land the term as the name of something already seen."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Keep warm sconces and a subtle projector flicker. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Gentle sideways dolly across the same seats. Leo brings his palms level in a small intuitive gesture. Ana nods once, eyes on him. An out-of-focus burgundy seat back fills the lens at the very end. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.10-3.30s Leo (Realization halfway through the question.) “Y ahí, ¿una cancela a la otra?” 3.60-8.30s Ana (Land the term as the name of something already seen.) “Exacto. En otros lugares se refuerzan. Eso es interferencia.”"
+  },
+  {
+    "id": "B03.04",
+    "bloque": "B03",
+    "desde": 2760,
+    "hasta": 2952,
+    "lugar": "placa",
+    "accion": "Salir de negro hacia dos filtros transparentes idénticos. Están paralelos. Cada uno cubre una rendija. El derecho gira un cuarto de vuelta. Las muescas del borde permiten leer el giro.",
+    "sonido": "Rodamiento fino y tope de metal.",
+    "direccion_en": "Emerge from a dark velvet occlusion into the brass slit assembly. Two clear circular filter holders sit side by side, one per slit. Each rim has a small notch at the top. Only the right ring rotates by one quarter turn and locks. Both apertures transmit light.",
+    "dialogos": [
+      {
+        "id": "B03.04.R1",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 115.15,
+        "fin_s": 118.05,
+        "voz": "es-419-concierge-8",
+        "texto": "¿Y cómo averiguo por cuál pasó?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A practical idea. Target 2.90 seconds.",
+        "intencion": "A practical idea."
+      },
+      {
+        "id": "B03.04.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 118.25,
+        "fin_s": 122.8,
+        "voz": "es-419-assistant-6",
+        "texto": "Podemos marcar cada camino con una polarización distinta.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Give the word room without a lecturer's cadence. Target 4.55 seconds.",
+        "intencion": "Give the word room without a lecturer's cadence."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B01.08 · ambas abiertas",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Macro practical photography in the dark projection booth. Brushed black vertical metal plate with two thin vertical slits, ivory backlight, burgundy drape left and brass mechanism right. Never show a flying particle. Emerge from a dark velvet occlusion into the brass slit assembly. Two clear circular filter holders sit side by side, one per slit. Each rim has a small notch at the top. Only the right ring rotates by one quarter turn and locks. Both apertures transmit light. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B03.05",
+    "bloque": "B03",
+    "desde": 2952,
+    "hasta": 3192,
+    "lugar": "visor",
+    "accion": "Otra placa limpia. Con filtros cruzados aparecen dos contribuciones superpuestas sin franjas finas. Corte a Leo tapándose los ojos con la mano. Ana lo observa.",
+    "sonido": "Clics, tela de la manga. Pausa cómica antes de la pregunta.",
+    "direccion_en": "First show a NEW exposure in the detector gate with a broad distribution and no fine stripes. Cut to a medium two-shot in the cinema. Leo covers only his eyes with one hand, smiling. His mouth remains visible, Ana raises her chin almost imperceptibly.",
+    "dialogos": [
+      {
+        "id": "B03.05.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 123.18,
+        "fin_s": 127.8,
+        "voz": "es-419-assistant-6",
+        "texto": "Ahora puedes distinguirlos. Mira lo que pasó con las franjas.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Let him notice before giving the answer. Target 4.62 seconds.",
+        "intencion": "Let him notice before giving the answer."
+      },
+      {
+        "id": "B03.05.R2",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 128.2,
+        "fin_s": 132.6,
+        "voz": "es-419-concierge-8",
+        "texto": "Se borraron. A ver… ¿y si cierro los ojos?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A mock serious suggestion. Target 4.40 seconds.",
+        "intencion": "A mock serious suggestion."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B03.04 · muescas perpendiculares",
+    "prompt_en": "10 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Black glass photon counting display set in a physical brass gate with two fixed brass rivets, one at each edge. Shallow angle reflections, burgundy velvet surround. All counts are tiny persistent ivory dots in the plane of the glass. No interface. First show a NEW exposure in the detector gate with a broad distribution and no fine stripes. Cut to a medium two-shot in the cinema. Leo covers only his eyes with one hand, smiling. His mouth remains visible, Ana raises her chin almost imperceptibly. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 5.20-9.60s Leo (A mock serious suggestion.) “Se borraron. A ver… ¿y si cierro los ojos?”"
+  },
+  {
+    "id": "B03.06",
+    "bloque": "B03",
+    "desde": 3192,
+    "hasta": 3384,
+    "lugar": "sala",
+    "accion": "Ana se inclina para comprobar que no hace trampa. Leo separa dos dedos para espiar. La misma luz ancha sigue bañándolos.",
+    "sonido": "Una butaca cede y vuelve. No añadir efecto al abrir los ojos.",
+    "direccion_en": "Hold a frontal medium close two-shot. Leo still shields his eyes, then peeks through two fingers. Ana leans a little closer to catch him peeking. Warm, dry humor. The light on their faces remains broad and steady.",
+    "dialogos": [
+      {
+        "id": "B03.06.R1",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 133.1,
+        "fin_s": 135.35,
+        "voz": "es-419-assistant-6",
+        "texto": "Puedes hasta salirte del cine.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Deadpan, suppress a smile. Target 2.25 seconds.",
+        "intencion": "Deadpan, suppress a smile."
+      },
+      {
+        "id": "B03.06.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 135.75,
+        "fin_s": 140.75,
+        "voz": "es-419-assistant-6",
+        "texto": "Mientras la luz lleve esa pista, da igual si alguien la lee.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Firmer and slower on the conclusion. Target 5.00 seconds.",
+        "intencion": "Firmer and slower on the conclusion."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B03.05 · mano sobre ojos",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Keep warm sconces and a subtle projector flicker. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Hold a frontal medium close two-shot. Leo still shields his eyes, then peeks through two fingers. Ana leans a little closer to catch him peeking. Warm, dry humor. The light on their faces remains broad and steady. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.10-2.35s Ana (Deadpan, suppress a smile.) “Puedes hasta salirte del cine.” 2.75-7.75s Ana (Firmer and slower on the conclusion.) “Mientras la luz lleve esa pista, da igual si alguien la lee.”"
+  },
+  {
+    "id": "B03.07",
+    "bloque": "B03",
+    "desde": 3384,
+    "hasta": 3600,
+    "lugar": "placa",
+    "accion": "El filtro derecho vuelve a su posición inicial. Cambia la placa, reaparecen las franjas en una exposición nueva. El tirón del mecanismo deja oír dos golpes cortos y uno largo.",
+    "sonido": "Primer motivo completo. Dos toques huecos y un arrastre, con timbre de aluminio distinto del proyector.",
+    "direccion_en": "Macro inserts. Return the right filter parallel to the left. Index a fresh plate. Fine interference bands build up again on the new glass. Drift into shadow behind a passing metal spoke. End just after a peculiar three-part metallic sound from elsewhere.",
+    "dialogos": [
+      {
+        "id": "B03.07.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 141.12,
+        "fin_s": 145.2,
+        "voz": "es-419-assistant-6",
+        "texto": "Alineo los filtros, repito la prueba… y regresan.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. A quick experiment and a small victory. Target 4.08 seconds.",
+        "intencion": "A quick experiment and a small victory."
+      },
+      {
+        "id": "B03.07.R2",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 147.0,
+        "fin_s": 149.6,
+        "voz": "es-419-concierge-8",
+        "texto": "Espera. Regresa tantito el sonido.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A sudden, personal recognition. Target 2.60 seconds.",
+        "intencion": "A sudden, personal recognition."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B03.04 · posición cruzada",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Macro practical photography in the dark projection booth. Brushed black vertical metal plate with two thin vertical slits, ivory backlight, burgundy drape left and brass mechanism right. Never show a flying particle. Macro inserts. Return the right filter parallel to the left. Index a fresh plate. Fine interference bands build up again on the new glass. Drift into shadow behind a passing metal spoke. End just after a peculiar three-part metallic sound from elsewhere. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B04.01",
+    "bloque": "B04",
+    "desde": 3600,
+    "hasta": 3792,
+    "lugar": "cinta",
+    "accion": "Una bobina de cinta magnética retrocede. Entra el sonido aislado. Corte a los ojos de Leo. Repite el patrón con el índice sobre el apoyabrazos de madera.",
+    "sonido": "Rebobinado, dos golpes y un arrastre. Respuesta más opaca sobre madera.",
+    "direccion_en": "Start on a matching black spindle in the projection booth. A quarter-inch magnetic tape reel rewinds and stops. Cut to Leo seated in his original place. He listens closely, then taps twice and drags one fingertip along the wooden armrest.",
+    "dialogos": [
+      {
+        "id": "B04.01.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 152.45,
+        "fin_s": 154.75,
+        "voz": "es-419-concierge-8",
+        "texto": "Eso lo hacía mi hermana.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Recognition before he says the last word. Target 2.30 seconds.",
+        "intencion": "Recognition before he says the last word."
+      },
+      {
+        "id": "B04.01.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 155.15,
+        "fin_s": 157.65,
+        "voz": "es-419-assistant-6",
+        "texto": "Venía en la grabación que me diste.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Honest and careful. Target 2.50 seconds.",
+        "intencion": "Honest and careful."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png"
+    ],
+    "raccord": "B03.07 · barrido negro, introducir grabadora",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Physical quarter-inch open reel audio recorder on a black felt table in the projection booth. Brushed aluminum reels, dark brown tape, warm brass guide. No labels or markings. Start on a matching black spindle in the projection booth. A quarter-inch magnetic tape reel rewinds and stops. Cut to Leo seated in his original place. He listens closely, then taps twice and drags one fingertip along the wooden armrest. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 2.45-4.75s Leo (Recognition before he says the last word.) “Eso lo hacía mi hermana.”"
+  },
+  {
+    "id": "B04.02",
+    "bloque": "B04",
+    "desde": 3792,
+    "hasta": 4008,
+    "lugar": "sala",
+    "accion": "Ana apaga el motor con un mando de latón. La lámpara de pasillo sigue encendida. Leo mira su propia mano.",
+    "sonido": "Cae el tono del motor. Queda una leve vibración del edificio.",
+    "direccion_en": "Intimate two-shot. Ana turns a small brass switch on a handheld remote below chest level. The flicker stops, warm aisle sconces remain. Leo stares at his right index finger and finally turns to her. Keep faces readable as the light changes.",
+    "dialogos": [
+      {
+        "id": "B04.02.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 158.1,
+        "fin_s": 162.45,
+        "voz": "es-419-concierge-8",
+        "texto": "Inés era la comandante. Así me preguntaba si la oía.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Hold her name briefly. Do not break down. Target 4.35 seconds.",
+        "intencion": "Hold her name briefly. Do not break down."
+      },
+      {
+        "id": "B04.02.R2",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 162.85,
+        "fin_s": 166.65,
+        "voz": "es-419-concierge-8",
+        "texto": "Ana… ¿de dónde sacaste las imágenes?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Careful, suddenly afraid of the answer. Target 3.80 seconds.",
+        "intencion": "Careful, suddenly afraid of the answer."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Intimate two-shot. Ana turns a small brass switch on a handheld remote below chest level. The flicker stops, warm aisle sconces remain. Leo stares at his right index finger and finally turns to her. Keep faces readable as the light changes. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.10-4.45s Leo (Hold her name briefly. Do not break down.) “Inés era la comandante. Así me preguntaba si la oía.” 4.85-8.65s Leo (Careful, suddenly afraid of the answer.) “Ana… ¿de dónde sacaste las imágenes?”"
+  },
+  {
+    "id": "B04.03",
+    "bloque": "B04",
+    "desde": 4008,
+    "hasta": 4200,
+    "lugar": "sala",
+    "accion": "Ana sostiene la mirada. Leo asiente sin darse cuenta y se frota la marca que dejó el dedo en el terciopelo.",
+    "sonido": "Silencio del motor. La fricción del terciopelo es el único acento.",
+    "direccion_en": "Over Leo's blurred shoulder, favor Ana's illuminated face. No projection flicker. She answers frankly. Shift to Leo's profile as he processes the distinction, his fingertip still on the fabric.",
+    "dialogos": [
+      {
+        "id": "B04.03.R1",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 167.1,
+        "fin_s": 171.2,
+        "voz": "es-419-assistant-6",
+        "texto": "Las hice yo. Del vuelo sólo tenemos el audio.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. No mystique. Make the disclosure simple and kind. Target 4.10 seconds.",
+        "intencion": "No mystique. Make the disclosure simple and kind."
+      },
+      {
+        "id": "B04.03.R2",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 171.52,
+        "fin_s": 174.85,
+        "voz": "es-419-concierge-8",
+        "texto": "Entonces, ¿por qué me hablaste de otro mundo?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Disappointed, ask for an honest answer. Target 3.33 seconds.",
+        "intencion": "Disappointed, ask for an honest answer."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Over Leo's blurred shoulder, favor Ana's illuminated face. No projection flicker. She answers frankly. Shift to Leo's profile as he processes the distinction, his fingertip still on the fabric. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.10-4.20s Ana (No mystique. Make the disclosure simple and kind.) “Las hice yo. Del vuelo sólo tenemos el audio.” 4.52-7.85s Leo (Disappointed, ask for an honest answer.) “Entonces, ¿por qué me hablaste de otro mundo?”"
+  },
+  {
+    "id": "B04.04",
+    "bloque": "B04",
+    "desde": 4200,
+    "hasta": 4416,
+    "lugar": "sala",
+    "accion": "Leo se vuelve del todo. Ana señala con los ojos el haz apagado. Un telón cruza el objetivo y revela dos butacas iguales vacías.",
+    "sonido": "El motor permanece apagado. Tela pesada abre paso a la siguiente imagen mental.",
+    "direccion_en": "Start close on both seated faces. Ana looks toward the dark screen after speaking. Track behind a burgundy side drape into a staged symmetrical pair of empty cinema seats. This is a visual analogy, never a portal.",
+    "dialogos": [
+      {
+        "id": "B04.04.R1",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 175.12,
+        "fin_s": 179.85,
+        "voz": "es-419-assistant-6",
+        "texto": "Porque hay una interpretación de la física cuántica que se llama «muchos mundos».",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Treat the name as a proposal, not a discovery. Target 4.73 seconds.",
+        "intencion": "Treat the name as a proposal, not a discovery."
+      },
+      {
+        "id": "B04.04.R2",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 180.12,
+        "fin_s": 183.6,
+        "voz": "es-419-concierge-8",
+        "texto": "¿Y las franjas demuestran que existen?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Hope getting ahead of the evidence. Target 3.48 seconds.",
+        "intencion": "Hope getting ahead of the evidence."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Start close on both seated faces. Ana looks toward the dark screen after speaking. Track behind a burgundy side drape into a staged symmetrical pair of empty cinema seats. This is a visual analogy, never a portal. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.12-4.85s Ana (Treat the name as a proposal, not a discovery.) “Porque hay una interpretación de la física cuántica que se llama «muchos mundos».”"
+  },
+  {
+    "id": "B04.05",
+    "bloque": "B04",
+    "desde": 4416,
+    "hasta": 4632,
+    "lugar": "butacas",
+    "accion": "Demostración imaginada en el mismo cine. Un fotón puede activar uno de dos sensores acoplados a los asientos. Se ilumina una sola lámpara de lectura. Vemos la izquierda.",
+    "sonido": "Relé a la izquierda. No repetir el motivo de Inés.",
+    "direccion_en": "Locked centered frontal view of the two empty seats. A separate tiny optical sensor is wired to each brass reading lamp. Show one localized click at the left sensor. Only the left reading lamp switches on. The right side remains dark. End on a still, clean composition.",
+    "dialogos": [
+      {
+        "id": "B04.05.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 184.08,
+        "fin_s": 187.1,
+        "voz": "es-419-assistant-6",
+        "texto": "No. Otras interpretaciones predicen las mismas franjas.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Clear and unambiguous. Target 3.02 seconds.",
+        "intencion": "Clear and unambiguous."
+      },
+      {
+        "id": "B04.05.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 187.28,
+        "fin_s": 192.8,
+        "voz": "es-419-assistant-6",
+        "texto": "Imagínate que un fotón puede activar una de estas dos lámparas.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Shift from explanation to a shared game. Target 5.52 seconds.",
+        "intencion": "Shift from explanation to a shared game."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B01.07 · tela y apliques",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. A staged thought experiment in the same auditorium. Rigid bilateral symmetry, two vacant wine velvet seats with identical small brass reading lights. Locked lens. Only one lamp emits light per outcome. Locked centered frontal view of the two empty seats. A separate tiny optical sensor is wired to each brass reading lamp. Show one localized click at the left sensor. Only the left reading lamp switches on. The right side remains dark. End on a still, clean composition. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B04.06",
+    "bloque": "B04",
+    "desde": 4632,
+    "hasta": 4824,
+    "lugar": "butacas",
+    "accion": "Repetir exactamente el encuadre con la derecha encendida y la izquierda a oscuras. Alternar dos instantes equivalentes por corte directo. En cada uno, el reflejo se queda de su lado.",
+    "sonido": "Un solo clic a la derecha. Las alternativas nunca se oyen juntas.",
+    "direccion_en": "Match the previous camera, empty seats and identical exposure exactly. A different possible outcome of the same instant. Begin with both lamps dark. Only the right lamp clicks on. Hold the right-only result. Neither a second event in the same history nor simultaneous lights.",
+    "dialogos": [
+      {
+        "id": "B04.06.R1",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 193.1,
+        "fin_s": 196.43,
+        "voz": "es-419-concierge-8",
+        "texto": "En una versión se prende la izquierda…",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Try out the idea, then yield the thought. Target 3.33 seconds.",
+        "intencion": "Try out the idea, then yield the thought."
+      },
+      {
+        "id": "B04.06.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 196.48,
+        "fin_s": 200.72,
+        "voz": "es-419-assistant-6",
+        "texto": "Y en otra, la derecha. Cada resultado deja su propio registro.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Give each alternative equal weight. Target 4.24 seconds.",
+        "intencion": "Give each alternative equal weight."
+      }
+    ],
+    "referencias": [],
+    "raccord": "B04.05 · cámara y asientos idénticos",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. A staged thought experiment in the same auditorium. Rigid bilateral symmetry, two vacant wine velvet seats with identical small brass reading lights. Locked lens. Only one lamp emits light per outcome. Match the previous camera, empty seats and identical exposure exactly. A different possible outcome of the same instant. Begin with both lamps dark. Only the right lamp clicks on. Hold the right-only result. Neither a second event in the same history nor simultaneous lights. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B04.07",
+    "bloque": "B04",
+    "desde": 4824,
+    "hasta": 5040,
+    "lugar": "sala",
+    "accion": "Por corte de forma, la lámpara de lectura se convierte en el aplique junto a Leo. Él se toca la sien y vuelve hacia Ana. Ella ya está mirándolo.",
+    "sonido": "Cola breve de relé. Vuelve el aire de la sala real.",
+    "direccion_en": "Match cut the right lamp to a brass aisle sconce beside Leo. Back in the actual cinema. Leo touches his temple, turning to Ana. She meets his eye. Slow push into a balanced two-shot. No duplicated people.",
+    "dialogos": [
+      {
+        "id": "B04.07.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 201.1,
+        "fin_s": 204.4,
+        "voz": "es-419-concierge-8",
+        "texto": "¿Y yo también soy parte del registro?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Put the emphasis on himself. Target 3.30 seconds.",
+        "intencion": "Put the emphasis on himself."
+      },
+      {
+        "id": "B04.07.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 204.65,
+        "fin_s": 209.65,
+        "voz": "es-419-assistant-6",
+        "texto": "Sí. En cada rama, una versión tuya recuerda haber visto una sola luz.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Calm and intimate, emphasize memory. Target 5.00 seconds.",
+        "intencion": "Calm and intimate, emphasize memory."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Match cut the right lamp to a brass aisle sconce beside Leo. Back in the actual cinema. Leo touches his temple, turning to Ana. She meets his eye. Slow push into a balanced two-shot. No duplicated people. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.10-3.40s Leo (Put the emphasis on himself.) “¿Y yo también soy parte del registro?” 3.65-8.65s Ana (Calm and intimate, emphasize memory.) “Sí. En cada rama, una versión tuya recuerda haber visto una sola luz.”"
+  },
+  {
+    "id": "B05.01",
+    "bloque": "B05",
+    "desde": 5040,
+    "hasta": 5232,
+    "lugar": "sala",
+    "accion": "Leo se inclina sobre el respaldo delantero. Al fondo, dos apliques desenfocados se separan al desplazarse la cámara. Ana guarda el mando.",
+    "sonido": "Madera bajo el peso de Leo. No vuelve el proyector.",
+    "direccion_en": "Track slowly along a row of seat backs as Leo leans forward onto the seat in front of him. Ana sets the remote down in her lap. Keep their eye line across the aisle of light. Only normal warm sconces in the background.",
+    "dialogos": [
+      {
+        "id": "B05.01.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 210.12,
+        "fin_s": 213.5,
+        "voz": "es-419-concierge-8",
+        "texto": "Entonces puede haber una rama donde Inés aterrizó.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A wish disguised as a deduction. Target 3.38 seconds.",
+        "intencion": "A wish disguised as a deduction."
+      },
+      {
+        "id": "B05.01.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 213.75,
+        "fin_s": 217.8,
+        "voz": "es-419-assistant-6",
+        "texto": "Si era posible. No sabemos si la falla se podía evitar.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Do not rush to comfort him. Target 4.05 seconds.",
+        "intencion": "Do not rush to comfort him."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Track slowly along a row of seat backs as Leo leans forward onto the seat in front of him. Ana sets the remote down in her lap. Keep their eye line across the aisle of light. Only normal warm sconces in the background. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.12-3.50s Leo (A wish disguised as a deduction.) “Entonces puede haber una rama donde Inés aterrizó.” 3.75-7.80s Ana (Do not rush to comfort him.) “Si era posible. No sabemos si la falla se podía evitar.”"
+  },
+  {
+    "id": "B05.02",
+    "bloque": "B05",
+    "desde": 5232,
+    "hasta": 5448,
+    "lugar": "cabina",
+    "accion": "Volvemos al traje marfil por asociación. El arnés vibra y luego se afloja cuando se apaga el motor. Sol de pista en la ventanilla. Sólo vemos a Leo imaginando un aterrizaje.",
+    "sonido": "El estruendo se reduce al siseo de presión. Sin señal de Inés.",
+    "direccion_en": "Hypothetical ending, match Leo's ivory suit and wine harness from the capsule insert. Same pilot seat. Violent vibration settles, warm low airfield sunlight falls across his cheek. Gloved fingers unfasten the buckle after landing. No other face. No second explosion.",
+    "dialogos": [
+      {
+        "id": "B05.02.R1",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 218.18,
+        "fin_s": 222.42,
+        "voz": "es-419-concierge-8",
+        "texto": "Pero si una versión de ella sobrevivió, ésa sí puede contarlo.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A careful rush of hope. Target 4.24 seconds.",
+        "intencion": "A careful rush of hope."
+      },
+      {
+        "id": "B05.02.R2",
+        "actor": "Leo",
+        "modo": "fuera de campo",
+        "inicio_s": 222.65,
+        "fin_s": 226.72,
+        "voz": "es-419-concierge-8",
+        "texto": "La que murió nunca va a decir «me morí».",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Falter on the last words. Target 4.07 seconds.",
+        "intencion": "Falter on the last words."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png"
+    ],
+    "raccord": "B01.01 · cabina y traje",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Inside the capsule from the existing insert. Leo alone, recognizable hair and face, no helmet, unmarked ivory pressure suit and wine harness. Airfield sunlight. This is an imagined arrival. Hypothetical ending, match Leo's ivory suit and wine harness from the capsule insert. Same pilot seat. Violent vibration settles, warm low airfield sunlight falls across his cheek. Gloved fingers unfasten the buckle after landing. No other face. No second explosion. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B05.03",
+    "bloque": "B05",
+    "desde": 5448,
+    "hasta": 5640,
+    "lugar": "sala",
+    "accion": "Leo por fin pronuncia la idea que lo inquieta. Ana no desvía la mirada. El movimiento de cámara se detiene antes de la respuesta.",
+    "sonido": "Se interrumpe el siseo al volver al cine. Separar las dos voces.",
+    "direccion_en": "Cut back to a clean close two-shot in the auditorium, unmoving at the end. Leo turns to her for confirmation. Ana stays still and holds eye contact. Play the moment with restraint and no special effects.",
+    "dialogos": [
+      {
+        "id": "B05.03.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 227.1,
+        "fin_s": 230.84,
+        "voz": "es-419-concierge-8",
+        "texto": "¿Y si para ella siempre hay un aterrizaje?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. An earnest question, not a joke. Target 3.74 seconds.",
+        "intencion": "An earnest question, not a joke."
+      },
+      {
+        "id": "B05.03.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 231.1,
+        "fin_s": 234.85,
+        "voz": "es-419-assistant-6",
+        "texto": "A esa conjetura le dicen inmortalidad cuántica.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Name the conjecture without endorsing it. Target 3.75 seconds.",
+        "intencion": "Name the conjecture without endorsing it."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Cut back to a clean close two-shot in the auditorium, unmoving at the end. Leo turns to her for confirmation. Ana stays still and holds eye contact. Play the moment with restraint and no special effects. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.10-3.84s Leo (An earnest question, not a joke.) “¿Y si para ella siempre hay un aterrizaje?” 4.10-7.85s Ana (Name the conjecture without endorsing it.) “A esa conjetura le dicen inmortalidad cuántica.”"
+  },
+  {
+    "id": "B05.04",
+    "bloque": "B05",
+    "desde": 5640,
+    "hasta": 5856,
+    "lugar": "cinta",
+    "accion": "En una mesa de montaje, las manos de Leo dejan una caja de aluminio con una bobina de audio. Ana aparta la tapa. El interior conserva la huella circular de la cinta.",
+    "sonido": "El metal resuena. La cinta cae suave sobre fieltro.",
+    "direccion_en": "Macro visual analogy on the editing bench. The ochre cuff of Leo sets down a shallow round aluminum audio tape tin. Ana's graphite blue fingertips lift the lid, revealing just one reel nestled in velvet. Focus on the unmarked reel as the lid passes the lens.",
+    "dialogos": [
+      {
+        "id": "B05.04.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 235.12,
+        "fin_s": 237.7,
+        "voz": "es-419-assistant-6",
+        "texto": "Piensa en las grabaciones de tierra.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Lead gently toward the error. Target 2.58 seconds.",
+        "intencion": "Lead gently toward the error."
+      },
+      {
+        "id": "B05.04.R2",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 237.95,
+        "fin_s": 243.67,
+        "voz": "es-419-assistant-6",
+        "texto": "Si sólo guardas grabaciones de aterrizajes, ¿cuántas explosiones vas a oír?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Keep the question practical and quiet. Target 5.72 seconds.",
+        "intencion": "Keep the question practical and quiet."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B04.01 · mesa y carrete",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Hands only, never show faces. Physical quarter-inch open reel audio recorder on a black felt table in the projection booth. Brushed aluminum reels, dark brown tape, warm brass guide. No labels or markings. Macro visual analogy on the editing bench. The ochre cuff of Leo sets down a shallow round aluminum audio tape tin. Ana's graphite blue fingertips lift the lid, revealing just one reel nestled in velvet. Focus on the unmarked reel as the lid passes the lens. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B05.05",
+    "bloque": "B05",
+    "desde": 5856,
+    "hasta": 6072,
+    "lugar": "sala",
+    "accion": "Leo contesta sin pensar. Baja los ojos, comprende lo que acaba de decir y retira el brazo del respaldo.",
+    "sonido": "Una respiración ocupa el hueco entre las frases de Leo.",
+    "direccion_en": "Single restrained close-up of Leo in the same seat. He answers automatically, then looks down. Let the realization register physically before he takes his arm off the seat ahead. End looking screen right.",
+    "dialogos": [
+      {
+        "id": "B05.05.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 244.16,
+        "fin_s": 244.93,
+        "voz": "es-419-concierge-8",
+        "texto": "Ninguna.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Instant. Target 0.77 seconds.",
+        "intencion": "Instant."
+      },
+      {
+        "id": "B05.05.R2",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 246.05,
+        "fin_s": 249.3,
+        "voz": "es-419-concierge-8",
+        "texto": "Pero eso no hace más seguro el vuelo.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. The realization costs him something. Target 3.25 seconds.",
+        "intencion": "The realization costs him something."
+      },
+      {
+        "id": "B05.05.R3",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 249.66,
+        "fin_s": 252.78,
+        "voz": "es-419-assistant-6",
+        "texto": "Ni garantiza que ella vaya a sobrevivir.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Firm, gentle, close by. Target 3.12 seconds.",
+        "intencion": "Firm, gentle, close by."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Single restrained close-up of Leo in the same seat. He answers automatically, then looks down. Let the realization register physically before he takes his arm off the seat ahead. End looking screen right. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.16-0.93s Leo (Instant.) “Ninguna.” 2.05-5.30s Leo (The realization costs him something.) “Pero eso no hace más seguro el vuelo.”"
+  },
+  {
+    "id": "B05.06",
+    "bloque": "B05",
+    "desde": 6072,
+    "hasta": 6264,
+    "lugar": "sala",
+    "accion": "Ana toma el pequeño mando y lo deja entre los dos, al alcance de Leo. Él no lo toca.",
+    "sonido": "El mando roza la madera. Una butaca distante vuelve a su resorte.",
+    "direccion_en": "Low two-shot from the seat ahead. Ana sets the tiny brass remote on the shared wooden armrest. Leo watches the object and leaves his hand still. Keep both mouths and eyes visible. No supernatural transfer.",
+    "dialogos": [
+      {
+        "id": "B05.06.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 253.08,
+        "fin_s": 256.46,
+        "voz": "es-419-concierge-8",
+        "texto": "¿Y si su conciencia pasa a la rama donde vive?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. One last attempt, quicker now. Target 3.38 seconds.",
+        "intencion": "One last attempt, quicker now."
+      },
+      {
+        "id": "B05.06.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 256.75,
+        "fin_s": 260.85,
+        "voz": "es-419-assistant-6",
+        "texto": "No tenemos evidencia de que pueda saltar de una rama a otra.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Warm but decisive. Target 4.10 seconds.",
+        "intencion": "Warm but decisive."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Low two-shot from the seat ahead. Ana sets the tiny brass remote on the shared wooden armrest. Leo watches the object and leaves his hand still. Keep both mouths and eyes visible. No supernatural transfer. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.08-3.46s Leo (One last attempt, quicker now.) “¿Y si su conciencia pasa a la rama donde vive?” 3.75-7.85s Ana (Warm but decisive.) “No tenemos evidencia de que pueda saltar de una rama a otra.”"
+  },
+  {
+    "id": "B05.07",
+    "bloque": "B05",
+    "desde": 6264,
+    "hasta": 6480,
+    "lugar": "sala",
+    "accion": "El encuadre se ensancha. A la izquierda del encuadre, junto a Leo se descubre la butaca vacía. Él alisa el asiento abatible, sin levantarse.",
+    "sonido": "Cede el muelle. El fondo se vacía y queda sólo su voz.",
+    "direccion_en": "Slow lateral move revealing a previously unseen empty seat at screen left, on Leo’s anatomical right, away from Ana. He presses its folding cushion down lightly with his RIGHT hand. Hold the posture and the silence. No vision of his sister.",
+    "dialogos": [
+      {
+        "id": "B05.07.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 261.18,
+        "fin_s": 264.33,
+        "voz": "es-419-concierge-8",
+        "texto": "Le guardé este lugar. Qué tontería.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Embarrassed by an old habit. Target 3.15 seconds.",
+        "intencion": "Embarrassed by an old habit."
+      },
+      {
+        "id": "B05.07.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 265.15,
+        "fin_s": 269.36,
+        "voz": "es-419-assistant-6",
+        "texto": "Leo… ¿alguna vez escuchaste la cinta hasta el final?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Ask permission with the eyes before speaking. Target 4.21 seconds.",
+        "intencion": "Ask permission with the eyes before speaking."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Slow lateral move revealing a previously unseen empty seat at screen left, on Leo’s anatomical right, away from Ana. He presses its folding cushion down lightly with his RIGHT hand. Hold the posture and the silence. No vision of his sister. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.18-3.33s Leo (Embarrassed by an old habit.) “Le guardé este lugar. Qué tontería.” 4.15-8.36s Ana (Ask permission with the eyes before speaking.) “Leo… ¿alguna vez escuchaste la cinta hasta el final?”"
+  },
+  {
+    "id": "B06.01",
+    "bloque": "B06",
+    "desde": 6480,
+    "hasta": 6696,
+    "lugar": "sala",
+    "accion": "Él mantiene abajo el asiento. Mira el mando entre ambos. La otra mano se acerca sin pulsar todavía.",
+    "sonido": "El resorte queda tensado. Pausa tras la confesión.",
+    "direccion_en": "Resume the exact pose. His RIGHT hand holds the empty cushion down. His left hand hovers near the remote between him and Ana. A very slow push toward him, keeping her reaction at frame right.",
+    "dialogos": [
+      {
+        "id": "B06.01.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 270.15,
+        "fin_s": 273.3,
+        "voz": "es-419-concierge-8",
+        "texto": "Siempre la paro después de esos golpes.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Admit something he has never said. Target 3.15 seconds.",
+        "intencion": "Admit something he has never said."
+      },
+      {
+        "id": "B06.01.R2",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 273.9,
+        "fin_s": 278.42,
+        "voz": "es-419-concierge-8",
+        "texto": "Ese día yo estaba en tierra. Y no me acuerdo si le contesté.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Let the admission land on the final verb. Target 4.52 seconds.",
+        "intencion": "Let the admission land on the final verb."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B05.07 · ambas manos",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Resume the exact pose. His RIGHT hand holds the empty cushion down. His left hand hovers near the remote between him and Ana. A very slow push toward him, keeping her reaction at frame right. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.15-3.30s Leo (Admit something he has never said.) “Siempre la paro después de esos golpes.” 3.90-8.42s Leo (Let the admission land on the final verb.) “Ese día yo estaba en tierra. Y no me acuerdo si le contesté.”"
+  },
+  {
+    "id": "B06.02",
+    "bloque": "B06",
+    "desde": 6696,
+    "hasta": 6888,
+    "lugar": "sala",
+    "accion": "Ana abre la mano y se aparta del mando. Leo pulsa con el pulgar izquierdo. El respaldo delantero llena el cuadro.",
+    "sonido": "Clic real del mando. La bobina tarda en arrancar.",
+    "direccion_en": "Ana withdraws her open hand and waits. Leo makes the decision himself. His left thumb depresses the single brass switch once. Move behind a dark velvet seat back into a full foreground wipe. No dialogue after the button.",
+    "dialogos": [
+      {
+        "id": "B06.02.R1",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 279.15,
+        "fin_s": 281.72,
+        "voz": "es-419-assistant-6",
+        "texto": "¿Quieres que me quede?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. An offer, not a prompt to hurry. Target 2.57 seconds.",
+        "intencion": "An offer, not a prompt to hurry."
+      },
+      {
+        "id": "B06.02.R2",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 282.14,
+        "fin_s": 284.25,
+        "voz": "es-419-concierge-8",
+        "texto": "Sí. Yo le doy.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Small real hesitation. Decide to do it himself. Target 2.11 seconds.",
+        "intencion": "Small real hesitation. Decide to do it himself."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Ana withdraws her open hand and waits. Leo makes the decision himself. His left thumb depresses the single brass switch once. Move behind a dark velvet seat back into a full foreground wipe. No dialogue after the button. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.15-2.72s Ana (An offer, not a prompt to hurry.) “¿Quieres que me quede?” 3.14-5.25s Leo (Small real hesitation. Decide to do it himself.) “Sí. Yo le doy.”"
+  },
+  {
+    "id": "B06.03",
+    "bloque": "B06",
+    "desde": 6888,
+    "hasta": 7104,
+    "lugar": "cinta",
+    "accion": "Plano continuo a ras de la cinta magnética. Primero la señal de Inés. Tras un hueco incómodo, llega una respuesta de madera por el canal de tierra. El rodillo sigue girando.",
+    "sonido": "0,6 y 0,9 s golpes de aluminio, 1,3–1,9 s arrastre. Dejar aire hasta 5,0 s. A 5,0 y 5,3 s golpes de madera, a 5,7–6,3 s arrastre. Sin voces.",
+    "direccion_en": "Single sustained extreme close-up of real magnetic tape moving over a polished capstan. The pinch roller turns with no stutter. Rack focus to the second guide only when the answering taps are heard. Let the reel keep turning through the silence. No human visible.",
+    "dialogos": [],
+    "referencias": [],
+    "raccord": "B04.01 · grabadora",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Physical quarter-inch open reel audio recorder on a black felt table in the projection booth. Brushed aluminum reels, dark brown tape, warm brass guide. No labels or markings. Single sustained extreme close-up of real magnetic tape moving over a polished capstan. The pinch roller turns with no stutter. Rack focus to the second guide only when the answering taps are heard. Let the reel keep turning through the silence. No human visible. No spoken words, no narration, location sound only."
+  },
+  {
+    "id": "B06.04",
+    "bloque": "B06",
+    "desde": 7104,
+    "hasta": 7296,
+    "lugar": "sala",
+    "accion": "Regreso a la mano de Leo sobre la madera. Alza los ojos hacia Ana y habla. Una sonrisa mínima y el labio inferior le tiembla.",
+    "sonido": "El sonido de tierra sigue angosto, con la textura de grabación. Se apaga antes de «consola».",
+    "direccion_en": "Start on Leo's left fingertip resting on the wooden armrest beside the remote. Tilt up in time for his line. He recognizes the sound, lifts his gaze toward Ana and catches a small, involuntary smile. Keep his lips clear.",
+    "dialogos": [
+      {
+        "id": "B06.04.R1",
+        "actor": "Ana",
+        "modo": "fuera de campo",
+        "inicio_s": 296.1,
+        "fin_s": 298.05,
+        "voz": "es-419-assistant-6",
+        "texto": "¿Reconoces ese ruido?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Ask softly without answering for him. Target 1.95 seconds.",
+        "intencion": "Ask softly without answering for him."
+      },
+      {
+        "id": "B06.04.R2",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 298.6,
+        "fin_s": 303.55,
+        "voz": "es-419-concierge-8",
+        "texto": "La consola de madera. La de mi estación. Ése soy yo.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Recognition. Echo the opening question as a statement. Target 4.95 seconds.",
+        "intencion": "Recognition. Echo the opening question as a statement."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Start on Leo's left fingertip resting on the wooden armrest beside the remote. Tilt up in time for his line. He recognizes the sound, lifts his gaze toward Ana and catches a small, involuntary smile. Keep his lips clear. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 2.60-7.55s Leo (Recognition. Echo the opening question as a statement.) “La consola de madera. La de mi estación. Ése soy yo.”"
+  },
+  {
+    "id": "B06.05",
+    "bloque": "B06",
+    "desde": 7296,
+    "hasta": 7488,
+    "lugar": "sala",
+    "accion": "Ana mira la butaca vacía y vuelve a él. Leo suelta el asiento con cuidado. El cojín vuelve sin golpe.",
+    "sonido": "El resorte se destensa. Dejar un instante sin ruido mecánico.",
+    "direccion_en": "A quiet two-shot with the empty seat at the left edge. Ana looks toward it, then back at Leo. He guides the empty cushion up very slowly with his RIGHT hand so it makes no bang. Do not fill the seat.",
+    "dialogos": [
+      {
+        "id": "B06.05.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 304.18,
+        "fin_s": 306.65,
+        "voz": "es-419-concierge-8",
+        "texto": "¿Crees que alcanzó a oírme?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Very direct, allow a little air. Target 2.47 seconds.",
+        "intencion": "Very direct, allow a little air."
+      },
+      {
+        "id": "B06.05.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 307.45,
+        "fin_s": 308.52,
+        "voz": "es-419-assistant-6",
+        "texto": "No sé.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Make room for uncertainty. Target 1.07 seconds.",
+        "intencion": "Make room for uncertainty."
+      },
+      {
+        "id": "B06.05.R3",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 309.1,
+        "fin_s": 311.75,
+        "voz": "es-419-assistant-6",
+        "texto": "Pero sí le contestaste.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Return his own discovery to him. Target 2.65 seconds.",
+        "intencion": "Return his own discovery to him."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "8 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. A quiet two-shot with the empty seat at the left edge. Ana looks toward it, then back at Leo. He guides the empty cushion up very slowly with his RIGHT hand so it makes no bang. Do not fill the seat. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.18-2.65s Leo (Very direct, allow a little air.) “¿Crees que alcanzó a oírme?” 3.45-4.52s Ana (Make room for uncertainty.) “No sé.” 5.10-7.75s Ana (Return his own discovery to him.) “Pero sí le contestaste.”"
+  },
+  {
+    "id": "B06.06",
+    "bloque": "B06",
+    "desde": 7488,
+    "hasta": 7704,
+    "lugar": "sala",
+    "accion": "Leo se vuelve hacia la cabina y pide otra vez la cinta. Ana acerca la mano al mando compartido. Leo la detiene con una mirada. Retroceso por la fila. Pantalla apagada, las dos figuras aún visibles.",
+    "sonido": "Tras la última palabra, rebobinado muy breve y el primer par de golpes. Dos segundos finales sin voz. Corte a negro al terminar el cuadro 7703.",
+    "direccion_en": "Begin close on both faces, then dolly slowly backward down the empty center aisle. Leo glances up. Ana reaches toward the brass remote on their shared armrest and stops at his look. He smiles. End with the projector dark and the pair still visible in the aisle light. No fade, no title card.",
+    "dialogos": [
+      {
+        "id": "B06.06.R1",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 312.2,
+        "fin_s": 313.9,
+        "voz": "es-419-concierge-8",
+        "texto": "¿La ponemos otra vez?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Simple and unguarded. Target 1.70 seconds.",
+        "intencion": "Simple and unguarded."
+      },
+      {
+        "id": "B06.06.R2",
+        "actor": "Ana",
+        "modo": "en cuadro",
+        "inicio_s": 314.26,
+        "fin_s": 315.7,
+        "voz": "es-419-assistant-6",
+        "texto": "¿La película?",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Check what he wants. Target 1.44 seconds.",
+        "intencion": "Check what he wants."
+      },
+      {
+        "id": "B06.06.R3",
+        "actor": "Leo",
+        "modo": "en cuadro",
+        "inicio_s": 316.35,
+        "fin_s": 318.65,
+        "voz": "es-419-concierge-8",
+        "texto": "No. La parte que me perdí.",
+        "estilo_en": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A small smile, barely. Leave silence. Target 2.30 seconds.",
+        "intencion": "A small smile, barely. Leave silence."
+      }
+    ],
+    "referencias": [
+      "Personajes/Leo/Toma.png",
+      "Personajes/Ana/Toma.png"
+    ],
+    "raccord": "B01.07 · sala y eje, actualizar luz y manos según continuidad",
+    "prompt_en": "9 seconds. Clean photoreal live action, full-frame 16:9, 24 fps. Natural skin, tactile practical materials, controlled blacks. No letterbox, grain, writing, subtitles, typography, logos, graphic overlays or music. Match Leo to his individual portrait: angular olive face, tousled wavy dark hair, short beard and mustache. Open ochre jacket over charcoal sweater. Match Ana to her separate portrait: smooth elongated graphite blue head, no eyebrows, gold temple freckles, amber eyes, pleated midnight cloak with copper trim. Projector already off. Warm aisle lighting only. Empty vintage cinema. Leo sits on screen left, facing right toward slightly taller Ana on screen right. Wine velvet seats, warm ribbed brass wall sconces. The screen is above the lens. Keep the adjacent seat at screen left vacant. Projection flicker stops in B04.02 and stays off thereafter. Begin close on both faces, then dolly slowly backward down the empty center aisle. Leo glances up. Ana reaches toward the brass remote on their shared armrest and stops at his look. He smiles. End with the projector dark and the pair still visible in the aisle light. No fade, no title card. Natural Mexico City Spanish sync dialogue only. Listener stays silent, mouth closed. No ad libs. Follow these local time windows: 0.20-1.90s Leo (Simple and unguarded.) “¿La ponemos otra vez?” 2.26-3.70s Ana (Check what he wants.) “¿La película?” 4.35-6.65s Leo (A small smile, barely. Leave silence.) “No. La parte que me perdí.”"
+  }
+]

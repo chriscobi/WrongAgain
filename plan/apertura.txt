@@ -1,0 +1,8 @@
+0|La luz tiembla en la cara de Leo. Lleva el traje marfil, sin casco. Está sujeto en una cápsula.|Vibración y arnés.
+1|Leo se inclina en la butaca del cine y busca los ojos de Ana.|Aspiración breve, proyector.
+2|Ana lo mira y baja los párpados.|Motor distante.
+3|Leo protesta y se vuelve hacia la pantalla.|Respaldo y tela.
+4|Regreso al plano de ambos. Leo ve venir el desenlace.|Su voz se adelanta al siguiente corte.
+5|Un marco oculta la cabina. La nave estalla sobre las nubes.|Motor y golpe grave.
+6|Ana le propone otro desenlace. A Leo se le borra la sonrisa.|Vuelve el proyector.
+7|La rueda descubre la placa en la cabina de proyección. Avance hasta las dos rendijas.|Trinquete y motor.

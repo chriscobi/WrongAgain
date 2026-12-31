@@ -1,0 +1,27 @@
+1
+00:00:03,400 --> 00:00:05,140
+Ana, ¿ese soy yo?
+
+2
+00:00:05,810 --> 00:00:06,410
+Sí.
+
+3
+00:00:07,560 --> 00:00:10,210
+Pero si yo me bajé de esa nave
+antes del despegue.
+
+4
+00:00:16,210 --> 00:00:18,530
+¿Y si en otro mundo
+te quedaste a bordo?
+
+5
+00:00:19,030 --> 00:00:20,390
+Pues ahí me morí.
+
+6
+00:00:21,990 --> 00:00:24,370
+¿Y si en ese mundo
+la nave no explotó?
+

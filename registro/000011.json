@@ -1,0 +1,20 @@
+{
+  "tipo": "toma",
+  "bloque": "B02",
+  "unidad": "B02.01",
+  "intentos": [
+    "B02.01-V01",
+    "B02.01.R1-T01",
+    "B02.01.R2-T02"
+  ],
+  "archivo": "bloques/B02/B02.01-V01/E03-B02.01-Google-TTS-MX.mp4",
+  "control": "bloques/B02/B02.01-V01/PARTE.md",
+  "empalme": "bloques/B02/B02.01-V01/fin-0863.png",
+  "nota": "Dos variantes de audio, imagen idéntica. TTS como propuesta para continuidad, sin aprobación artística. Original en evento 000004.",
+  "utc": "2026-12-31T15:47:58.448281+00:00",
+  "huellas": {
+    "archivo": "0b21c45bc2c84b6eb3f903fbc3feab25c0ab50cedebe0c5ca57bf28a2aa9c196",
+    "control": "624affdfb359fd2b1ff1806a7bdeffd4fd4aca287533f84856793d4de4f1c201",
+    "empalme": "ee36148f36877e1464926f7c97e59090d761a700a151d682b32323ff3e2b8c49"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tipo": "toma",
+  "bloque": "B02",
+  "unidad": "B02.02",
+  "intentos": [
+    "B02.02-V01"
+  ],
+  "archivo": "bloques/B02/B02.02-V01/E03-B02.02-Flow.mp4",
+  "control": "bloques/B02/B02.02-V01/PARTE.md",
+  "empalme": "bloques/B02/B02.02-V01/fin-1055.png",
+  "nota": "00:36–00:44 · [864,1056). Extensión de B02.01. Se conservaron los cuadros [144,336) del archivo de 14 s con su sonido. Acercamiento frontal al visor negro con dos remaches diagonales. Aparecen tres detecciones nuevas, cuatro en total. Ana dice «Va otro. Un fotón» en lugar de la explicación completa. Leo dice «Ni cerquita. A ver, mándalos más rápido». Sin personas en cuadro. B02.04 retoma el visor desde aquí. Pendiente de valoración de Chris."
+}

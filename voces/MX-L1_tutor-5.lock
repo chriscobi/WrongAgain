@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+    {
+      "type": "user_input",
+      "content": [
+        {
+          "type": "text",
+          "text": "Ana, ¿ese soy yo?",
+          "annotations": [
+            {
+              "type": "speech_metadata",
+              "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Suddenly recognizes his own face. Say her name, a short pause, then ask incredulously with a rising finish. 1.6 seconds."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "response_format": {
+    "type": "audio"
+  },
+  "generation_config": {
+    "speech_config": [
+      {
+        "voice": "es-419-tutor-5"
+      }
+    ]
+  }
+}

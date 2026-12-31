@@ -1,0 +1,48 @@
+{
+  "reparto": {
+    "Leo": {
+      "id": "WA-LEO-01",
+      "perfil": "Personajes/Leo/perfil.json",
+      "retrato": "Personajes/Leo/Toma.png",
+      "muestras_flow": [
+        "Leo-P01",
+        "Leo-P02",
+        "Leo-P04",
+        "Leo-P06"
+      ],
+      "registro": "produccion/v3/voces/registro/Leo/Leo-acumulado-estereo.wav",
+      "sha256_acumulado": "34760491c508d367348128681568b71e23282785c286e0d2e692a41e0c108497",
+      "segundos_con_margenes_sin_pausas_agregadas": 6.85,
+      "respaldo_sound_v2": "voice_vc_e73ffe29789c_74404e214cee4022a02dcdc3923ce8db"
+    },
+    "Ana": {
+      "id": "WA-ANA-01",
+      "perfil": "Personajes/Ana/perfil.json",
+      "retrato": "Personajes/Ana/Toma.png",
+      "muestras_flow": [
+        "Ana-P01",
+        "Ana-P03",
+        "Ana-P05",
+        "Ana-P06"
+      ],
+      "registro": "produccion/v3/voces/registro/Ana/Ana-acumulado-estereo.wav",
+      "sha256_acumulado": "6bf282b17378ed58ee7a3ff68f2de1cf5a9dc3e0721d0bf60de101572cec2b8a",
+      "segundos_con_margenes_sin_pausas_agregadas": 7.064,
+      "respaldo_sound_v2": "voice_vc_e73ffe29789c_6bcdf314144542578ff5e6fd8b219369"
+    }
+  },
+  "sha256_referencias": {
+    "Personajes/Leo/Toma.png": "5f24321748c4684449c48d8b757025d208706d23945c264f2de73e8fd2a42b3e",
+    "Personajes/Leo/Detalle.png": "12ec77f5b7ee5dc94907b2ba69b495a9556b22bb21c1e0beeb77e248ba5b50c3",
+    "Personajes/Leo/Rostro.png": "c1f0c9328a56e405f5569f4ec69e9bb0fb2ea293b3bde55e402e8a644a0b2908",
+    "Personajes/Leo/Cuerpo.png": "b43863fdf4eff253b20f17b8370a1313c3927592a7b9945e42f59f77d2b9ee63",
+    "Personajes/Leo/perfil.json": "c53ab5d6970e00f27f7511ddf9e293ec81c53e6f450184ef4774fb73f0ddff6a",
+    "Personajes/Leo/voz.wav": "4af1acf4f8122da081d89f42e079225f5cfa135fec4578be9602aee501297fa2",
+    "Personajes/Ana/Toma.png": "b11ee4b26c783fa5b78425cc6c3ad77af5478ba66aaaf85391cc8801f78afa90",
+    "Personajes/Ana/Detalle.png": "24e999856fa57631c247ff5a767f6f2645dfe9d69799dca97917630b893d9a3b",
+    "Personajes/Ana/Rostro.png": "eaabd94488e0f1ec8abfef96a6da1e106abbe28420fbf50c27213a2019e17a34",
+    "Personajes/Ana/Cuerpo.png": "7479dcfcac018c60ee47463a732cd78420ee0dff5f7c400f4f792ab8d53b029a",
+    "Personajes/Ana/perfil.json": "692c58324e90acf627aaa8cca5ed54e5dd02164a4d4fb5beebd690f90858bfe4",
+    "Personajes/Ana/voz.wav": "a86f950dc54d4048ddde3614531fb810a9241df5d9e0f856698ea4ecadd44a68"
+  }
+}

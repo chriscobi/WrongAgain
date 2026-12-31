@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+    {
+      "type": "user_input",
+      "content": [
+        {
+          "type": "text",
+          "text": "Pero si yo me bajé de esa nave antes del despegue.",
+          "annotations": [
+            {
+              "type": "speech_metadata",
+              "style": "Live-action intimate film dialogue in natural contemporary central Mexican Spanish, speaking quietly to one friend a foot away in an empty movie theater. Close dry voice, conversational, no narration. Mexican man, age 33. Warm mid-low register, very slight grain, thoughtful, vulnerable. Quiet urgent protest of disbelief in a single breath. Speak fairly quickly, about three seconds."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "response_format": {
+    "type": "audio"
+  },
+  "generation_config": {
+    "speech_config": [
+      {
+        "voice": "es-419-podcaster-3"
+      }
+    ]
+  }
+}

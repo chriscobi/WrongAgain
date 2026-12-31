@@ -1,0 +1,38 @@
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "6.000000",
+      "nb_read_frames": "144"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "6.000000",
+      "nb_read_frames": "282"
+    }
+  ],
+  "bytes": 1424046,
+  "sha256": "0b21c45bc2c84b6eb3f903fbc3feab25c0ab50cedebe0c5ca57bf28a2aa9c196",
+  "decoded": true,
+  "levels": {
+    "input_i": "-18.32",
+    "input_tp": "-1.84",
+    "input_lra": "1.50",
+    "input_thresh": "-30.32",
+    "output_i": "-16.49",
+    "output_tp": "-1.50",
+    "output_lra": "4.10",
+    "output_thresh": "-27.61",
+    "normalization_type": "dynamic",
+    "target_offset": "0.49"
+  }
+}

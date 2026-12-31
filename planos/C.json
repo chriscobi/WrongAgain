@@ -1,0 +1,38 @@
+{
+  "id": "v1_ChdHd3cyYTVEYlBQdVU2ZGtQb3ZlQnVRdxIXb0F3MmE2M1VDdXFmejdJUHlxaUdvUUU",
+  "status": "completed",
+  "model": "gemini-omni-1.2-flash",
+  "usage": {
+    "total_tokens": 118979,
+    "total_input_tokens": 60799,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 57920
+      },
+      {
+        "modality": "text",
+        "tokens": 679
+      },
+      {
+        "modality": "image",
+        "tokens": 2200
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 57920,
+    "output_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 57920
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 260,
+    "initial_input_tokens": 60799
+  },
+  "created": "2026-12-31T08:04:48Z",
+  "sha256": "c837883664614595e9c8af00597dddcbfe1533893aeca685f200c9fc8fc5202c",
+  "bytes": 7025650,
+  "usd": 0.7885785
+}

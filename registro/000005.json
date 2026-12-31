@@ -1,0 +1,15 @@
+{
+  "tipo": "inicio",
+  "bloque": "B02",
+  "id": "B02.01.R1-T01",
+  "nota": "Ana fuera de campo · es-419-assistant-6",
+  "unidad": "B02.01.R1",
+  "permiso": "Chris autorizó hasta 1 MXN para ambas voces de B02.01",
+  "modelo": "gemini-3.8-flash-tts",
+  "solicitud": "bloques/B02/B02.01.R1-T01/solicitud.json",
+  "reserva_mxn": 0.5,
+  "utc": "2026-12-31T15:43:31.645940+00:00",
+  "huellas": {
+    "solicitud": "cfb776c5c5495fe8cf9fd4029136a88fb6aa19219f57173f31ea50e7b4119766"
+  }
+}

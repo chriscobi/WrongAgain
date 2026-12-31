@@ -1,0 +1,15 @@
+{
+  "tipo": "inicio",
+  "bloque": "B02",
+  "id": "B02.01.R2-T01",
+  "nota": "Leo fuera de campo · es-419-concierge-8",
+  "unidad": "B02.01.R2",
+  "permiso": "Chris autorizó hasta 1 MXN para ambas voces de B02.01",
+  "modelo": "gemini-3.8-flash-tts",
+  "solicitud": "bloques/B02/B02.01.R2-T01/solicitud.json",
+  "reserva_mxn": 0.5,
+  "utc": "2026-12-31T15:43:35.030076+00:00",
+  "huellas": {
+    "solicitud": "4907d4d0d6975ecd44a3c8c3b2e7f605eabf415335b4eb5e689a62329dbd87da"
+  }
+}

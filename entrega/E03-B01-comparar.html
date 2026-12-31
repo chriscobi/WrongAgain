@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-MX"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leo y Ana · Comparar voces de la apertura</title>
+<style>
+*{box-sizing:border-box}body{background:#101519;color:#fff6e4;margin:0;font:16px/1.45 system-ui,sans-serif}main{max-width:990px;margin:auto;padding:20px}header,nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}small{color:#eec580;letter-spacing:.12em}h1{font-size:clamp(21px,4vw,31px);margin:0 0 12px}video{width:100%;max-height:60vh;background:#000;display:block;aspect-ratio:16/9}nav{margin-top:14px}button{cursor:pointer;font:inherit;font-weight:550;border-radius:7px;border:1px solid #776c58;padding:.55em .9em;color:inherit;background:#20282e}button[aria-pressed=true]{background:#f4c77e;color:#171c1f}button:focus-visible{outline:3px solid #a0e0ff}p{color:#c8cfcc;font-size:15px}a{color:#f4c77e}#status{margin-left:auto;color:#f4c77e}
+</style>
+<main>
+<header><small>WRONGAGAIN · E03 / B01</small><small>00:00 – 00:30</small></header>
+<h1>La función que me perdí</h1>
+<video controls playsinline preload="auto" src="E03-La-funcion-que-me-perdi-Omni-ES.mp4"></video>
+<nav aria-label="Pista de voz"><button id="a" aria-pressed="true">A · Omni nativo</button><button id="b" aria-pressed="false">B · Google TTS</button><span id="status" aria-live="polite">Voces nativas</span></nav>
+<nav aria-label="Escuchar desde"><button data-t="0">Inicio</button><button data-t="3">Leo · 00:03</button><button data-t="15.5">Ana y Leo · 00:15.5</button><button data-t="25">Rendijas · 00:25</button></nav>
+<p>Pulsa A o B para cambiar de versión en el mismo instante. Las seis intervenciones del cine tienen audio nativo. En el cohete y las rendijas, solo la versión TTS incluye diálogo.</p>
+<a href="E03-La-funcion-que-me-perdi-Omni-ES.mp4">Abrir original reconstruido</a> &nbsp; · &nbsp;
+<a href="E03-La-funcion-que-me-perdi-MX.mp4">Abrir doblaje</a>
+</main>
+<script>
+const v=document.querySelector('video'),buttons=['a','b'].map(k=>document.getElementById(k)),files=[v.getAttribute('src'),'E03-La-funcion-que-me-perdi-MX.mp4'];
+let which=0,seek=0,resume=false,loading=false;
+function play(){v.play().catch(()=>{})}
+function choose(i){
+ if(which===i)return;
+ if(!loading){seek=v.currentTime;resume=!v.paused}
+ which=i;loading=true;
+ buttons.forEach((el,n)=>el.setAttribute('aria-pressed',String(i===n)));
+ document.getElementById('status').textContent=i?'Google TTS':'Voces nativas';
+ v.src=files[i];v.load();
+}
+v.addEventListener('loadedmetadata',()=>{if(loading){loading=false;v.currentTime=seek;if(resume)play()}});
+buttons.forEach((el,n)=>el.onclick=()=>choose(n));
+document.querySelectorAll('[data-t]').forEach(el=>el.onclick=()=>{seek=Number(el.dataset.t);resume=true;if(!loading){v.currentTime=seek;play()}});
+document.addEventListener('keydown',e=>{if(e.ctrlKey||e.altKey||e.metaKey)return;const k=e.key.toLowerCase();if(k==='a'||k==='b')choose(k==='a'?0:1)});
+</script></html>

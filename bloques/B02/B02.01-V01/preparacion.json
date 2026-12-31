@@ -1,0 +1,19 @@
+{
+  "unidad": "B02.01",
+  "proyecto": "https://flow.google.com/project/6114fa7c-51ec-4844-bc6b-82a07705ef72",
+  "modalidad": "Google Flow en Chrome · Manual · Video · Fotogramas",
+  "modelo": "Omni 1.2 Flash",
+  "salidas": 1,
+  "resolucion": "720p",
+  "formato": "16:9",
+  "duracion_s": 6,
+  "intervalo_global_24fps": [
+    720,
+    864
+  ],
+  "fotograma_inicial": "revision/fin-E03-La-funcion-que-me-perdi-MX.png",
+  "sha256": "0b5284be4f21e37f91cd32366878f9823c61b9f8d3e58edfada51db4810419b4",
+  "saldo_creditos_flow": 985,
+  "consulta_local": "2026-12-31T09:33:37-06:00",
+  "precio_creditos_flow": 18
+}

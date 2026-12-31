@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E03 · La función que me perdí — 01:02</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--fg:#fff5e1;--gold:#f4c77e;--muted:#b6bdbd;--border:#394044}
+body{margin:0;background:#101519;color:var(--fg);font:16px/1.42 system-ui,sans-serif}main{max-width:1380px;margin:auto;padding:clamp(16px,3.3vw,52px)}
+header,.row,footer,.brand{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--border);padding-bottom:17px;color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.13em}
+.brand:before{content:"";display:block;width:6px;height:22px;background:var(--gold);box-shadow:10px 0 var(--gold);border-radius:5px;margin-right:7px}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(30px,4vw,55px);letter-spacing:-.035em;margin:20px 0 24px;line-height:1.12}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,29%);gap:clamp(18px,2.3vw,36px)}
+video{width:100%;aspect-ratio:16/9;background:#060909;display:block;border-radius:9px;object-fit:contain}
+p{color:var(--muted);margin:6px 0 0;font-size:14px}h2,h3{margin:0;font-weight:550}h2{font-size:20px}h3{font-size:13px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+a{color:var(--gold);text-underline-offset:4px}button{border:1px solid transparent;background:none;text-align:left;color:inherit;font:inherit;cursor:pointer;transition:background .16s,border-color .16s}
+button:focus-visible,a:focus-visible{outline:3px solid #98d4ff;outline-offset:1px}
+button:hover{background:#20292e}button[aria-pressed=true]{border-color:var(--gold);background:#332e24}
+#list{display:grid;gap:7px;margin:12px 0}
+#list button{display:flex;gap:12px;align-items:center;width:100%;padding:7px 9px;border-radius:8px}
+#list img{width:30%;max-width:100px;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+#list b{display:block;font-size:15px;font-weight:550}
+small{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+#list small{color:var(--gold)}.row{margin-top:18px}#open{font-size:14px}
+#timeline{display:flex;gap:4px;margin:14px 0 4px}
+#timeline button{padding:0;height:14px;border-radius:3px;background:#444b4e}#timeline button:hover{background:#886d42}
+#timeline button.on{background:var(--gold)}
+.times{display:flex;justify-content:space-between}footer{border-top:1px solid var(--border);margin-top:26px;padding-top:14px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}#list{grid-template-columns:1fr 1fr}main{max-width:760px}header{font-size:11px}}
+@media(max-width:590px){#list{grid-template-columns:1fr}header{gap:8px}h2{font-size:18px}.row{gap:8px}}
+</style></head>
+<body><main>
+<header><span class="brand">WRONGAGAIN &nbsp; / &nbsp; E03</span><span>LEO Y ANA &nbsp; · &nbsp; 01:02</span></header>
+<h1>La función que me perdí</h1>
+<div class="layout"><section aria-label="Reproductor">
+<video id="player" controls playsinline preload="metadata" poster="E03-62/portada.jpg" src="E03-01m02s-Nativo.mp4"></video>
+<div class="row"><h2 id="title" aria-live="polite">Montaje completo</h2><a id="open" href="E03-01m02s-Nativo.mp4">Abrir MP4 ↗</a></div>
+<p id="caption">00:00 – 01:02 · Apertura y cuatro tomas de El lugar imposible</p>
+<nav id="timeline" aria-label="Saltar a una escena en el montaje"></nav>
+<div class="times"><small>00:00</small><small id="here">Apertura</small><small>01:02</small></div>
+</section>
+<aside><h3>Montaje y tomas</h3><nav id="list" aria-label="Elegir vídeo"></nav>
+<p>Elige una toma para verla por separado. La barra segmentada salta a esa escena dentro del montaje.</p></aside></div>
+<footer><small>1280 × 720 &nbsp; · &nbsp; 24 fps &nbsp; · &nbsp; Audio nativo en español</small><small>Omni / Flow &nbsp; · &nbsp; Corte de revisión</small></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const clips=[
+ ['E03-01m02s-Nativo.mp4','Montaje completo','E03',0,62,'portada'],
+ ['E03-La-funcion-que-me-perdi-Omni-ES.mp4','La sala de cine','B01',0,30,'sala'],
+ ['../bloques/B02/B02.01-V01/E03-B02.01-Flow.mp4','El primer punto','B02.01',30,36,'primero'],
+ ['E03-B02.02-Flow.mp4','Cuatro puntos','B02.02',36,44,'cuatro'],
+ ['E03-B02.03-Flow.mp4','La apuesta','B02.03',44,52,'apuesta'],
+ ['E03-B02.04-Flow.mp4','Las franjas','B02.04',52,62,'franjas']
+];
+const player=$('player'),time=s=>'0'+Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+let current=0,ver=0;
+function indicate(){
+ const t=current?clips[current][3]:Math.min(61.99,player.currentTime||0);
+ const pos=clips.findIndex((c,j)=>j>0&&t>=c[3]&&t<c[4]);
+ [...$('timeline').children].forEach((b,i)=>b.classList.toggle('on',i+1===pos));
+ $('here').textContent=clips[pos][2]+' · '+clips[pos][1];
+}
+function select(i,start=0){
+ const c=clips[i],ticket=++ver;
+ const run=()=>{if(ver!==ticket)return;player.currentTime=start;player.play().catch(()=>{});indicate()};
+ if(i!==current){
+   current=i;player.pause();player.poster='E03-62/'+c[5]+'.jpg';player.src=c[0];
+   player.addEventListener('loadedmetadata',run,{once:true});player.load();
+ }else if(player.readyState>=1)run();else player.addEventListener('loadedmetadata',run,{once:true});
+ $('title').textContent=c[1];$('open').href=c[0];
+ $('caption').textContent=time(c[3])+' – '+time(c[4])+' · '+(i?c[2]+' · '+(c[4]-c[3])+' s':'Apertura y cuatro tomas de El lugar imposible');
+ [...$('list').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i?'true':'false'));
+ indicate();
+}
+clips.forEach((c,i)=>{
+ const b=document.createElement('button');
+ b.innerHTML='<img alt="" src="E03-62/'+c[5]+'.jpg"><span><small>'+c[2]+' &nbsp; '+time(c[3])+' – '+time(c[4])+'</small><b>'+c[1]+'</b></span>';
+ b.setAttribute('aria-pressed',String(i===0));b.onclick=()=>select(i);$('list').append(b);
+ if(i){const m=document.createElement('button');m.style.flex=c[4]-c[3];m.title=time(c[3])+' · '+c[1];m.setAttribute('aria-label',m.title);m.onclick=()=>select(0,c[3]);$('timeline').append(m)}
+});
+player.addEventListener('timeupdate',indicate);indicate();
+</script>
+</body></html>

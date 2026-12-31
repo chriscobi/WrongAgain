@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+    {
+      "type": "user_input",
+      "content": [
+        {
+          "type": "text",
+          "text": "¿Y si en ese mundo la nave no explotó?",
+          "annotations": [
+            {
+              "type": "speech_metadata",
+              "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Challenge him gently with a hint of a smile. Stress no. One flowing question in 2.4 seconds."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "response_format": {
+    "type": "audio"
+  },
+  "generation_config": {
+    "speech_config": [
+      {
+        "voice": "es-419-assistant-6"
+      }
+    ]
+  }
+}

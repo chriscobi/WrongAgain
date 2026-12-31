@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+    {
+      "type": "user_input",
+      "content": [
+        {
+          "type": "text",
+          "text": "¿Y si en otro mundo te quedaste a bordo?",
+          "annotations": [
+            {
+              "type": "speech_metadata",
+              "style": "Live-action intimate film dialogue in natural contemporary central Mexican Spanish, speaking quietly to one friend a foot away in an empty movie theater. Close dry voice, conversational, no narration. Mature adult woman. Warm, calm, clear medium-low female register. Effortlessly precise, tender, almost hushed. Ask him to imagine a possibility, gently and very seriously. About 3 seconds."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "response_format": {
+    "type": "audio"
+  },
+  "generation_config": {
+    "speech_config": [
+      {
+        "voice": "es-419-assistant-6"
+      }
+    ]
+  }
+}

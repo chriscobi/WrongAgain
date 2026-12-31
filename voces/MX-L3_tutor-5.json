@@ -1,0 +1,28 @@
+{
+  "id": "v1_Chc5Z3cyYThUMkRlRGp6N0lQaTRTZzZBSRIXOWd3MmE4VDJEZURqejdJUGk0U2c2QUk",
+  "model": "gemini-3.8-flash-tts",
+  "created": "2026-12-31T08:06:16Z",
+  "status": "completed",
+  "usage": {
+    "total_tokens": 39,
+    "total_input_tokens": 7,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 7
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 32,
+    "output_tokens_by_modality": [
+      {
+        "modality": "audio",
+        "tokens": 32
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 7
+  },
+  "usd": 0.0002915
+}

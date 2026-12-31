@@ -1,0 +1,54 @@
+{
+  "fps": 24,
+  "cuadros": 720,
+  "planos": [
+    {
+      "id": "E03-P01",
+      "archivo": "originales/B.mp4",
+      "desde": 0,
+      "hasta": 54
+    },
+    {
+      "id": "E03-P02",
+      "archivo": "originales/A.mp4",
+      "desde": 0,
+      "hasta": 73
+    },
+    {
+      "id": "E03-P03",
+      "archivo": "originales/A.mp4",
+      "desde": 73,
+      "hasta": 115
+    },
+    {
+      "id": "E03-P04",
+      "archivo": "originales/A.mp4",
+      "desde": 115,
+      "hasta": 191
+    },
+    {
+      "id": "E03-P05",
+      "archivo": "originales/A.mp4",
+      "desde": 191,
+      "hasta": 216
+    },
+    {
+      "id": "E03-P06",
+      "archivo": "originales/B.mp4",
+      "desde": 66,
+      "hasta": 168
+    },
+    {
+      "id": "E03-P07",
+      "archivo": "originales/C.mp4",
+      "desde": 252,
+      "hasta": 480
+    },
+    {
+      "id": "E03-P08",
+      "archivo": "originales/D.mp4",
+      "desde": 0,
+      "hasta": 120
+    }
+  ]
+}

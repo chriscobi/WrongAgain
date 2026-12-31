@@ -1,0 +1,11 @@
+{
+  "tipo": "inicio",
+  "bloque": "B02",
+  "id": "B02.01.R1-T01",
+  "nota": "Ana fuera de campo · es-419-assistant-6",
+  "unidad": "B02.01.R1",
+  "permiso": "Chris autorizó hasta 1 MXN para ambas voces de B02.01",
+  "modelo": "gemini-3.8-flash-tts",
+  "solicitud": "bloques/B02/B02.01.R1-T01/solicitud.json",
+  "reserva_mxn": 0.5
+}

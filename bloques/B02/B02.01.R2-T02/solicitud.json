@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+    {
+      "type": "user_input",
+      "content": [
+        {
+          "type": "text",
+          "text": "¿Ya? Apenas se ve.",
+          "annotations": [
+            {
+              "type": "speech_metadata",
+              "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured.  Speak up clearly across the room. A quick, incredulous question. Then a small beat before the dry, slightly amused observation. Articulate the first vowel of apenas clearly, keep the words connected, and land on a falling note on ve. Confident and conversational. Two seconds."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "response_format": {
+    "type": "audio"
+  },
+  "generation_config": {
+    "speech_config": [
+      {
+        "voice": "es-419-concierge-8"
+      }
+    ]
+  }
+}

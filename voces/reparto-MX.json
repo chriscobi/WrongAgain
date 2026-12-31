@@ -1,0 +1,154 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "status": "E03 para revisión",
+  "actors": {
+    "Leo": {
+      "character_id": "WA-LEO-01",
+      "voice": {
+        "id": "es-419-concierge-8",
+        "type": "prebuilt",
+        "display_name": "Concierge 8",
+        "language_code": "es-419",
+        "region_code": "419",
+        "accent": "Mexico Spanish",
+        "persona": "Concierge & EA (Tour Guide)",
+        "context": "Enterprise Agent",
+        "gender": "male",
+        "pitch": "low",
+        "description": "42-year-old Tour Guide from Mexico. Speaks Mexican Spanish. Tone is conversational, slightly dry humor, and warm"
+      },
+      "takes": [
+        {
+          "file": "voces/MX-L1_concierge-8.wav",
+          "sha256": "677826878acbf4fb8f4014bf540929de603b4dd798d630aff2c44a6ffa7b5862",
+          "direction": {
+            "type": "text",
+            "text": "Ana, ¿ese soy yo?",
+            "annotations": [
+              {
+                "type": "speech_metadata",
+                "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Suddenly recognizes his own face. Say her name, a short pause, then ask incredulously with a rising finish. 1.6 seconds."
+              }
+            ]
+          }
+        },
+        {
+          "file": "voces/MX-L2_concierge-8.wav",
+          "sha256": "ea6c1027dc0297ef760756e47f576dcecdbd76ce7459c87b926924f4aff5da33",
+          "direction": {
+            "type": "text",
+            "text": "Pero si yo me bajé de esa nave antes del despegue.",
+            "annotations": [
+              {
+                "type": "speech_metadata",
+                "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. Protest in disbelief with a quick connected flow of words. Stress bajé. 2.5 seconds."
+              }
+            ]
+          }
+        },
+        {
+          "file": "voces/MX-L3_concierge-8.wav",
+          "sha256": "cd43d3a80844b241d87e9d9a8eb92295428d4628a967c43d763aef2d33c2aa7c",
+          "direction": {
+            "type": "text",
+            "text": "Esa nave explotó.",
+            "annotations": [
+              {
+                "type": "speech_metadata",
+                "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A painful fact he still cannot process. 1.5 seconds."
+              }
+            ]
+          }
+        },
+        {
+          "file": "voces/MX-L4_concierge-8.wav",
+          "sha256": "1d7274463f4ad2ff2ff5aae35beacef4495cce4b1a8b0277221f0fc89291b89a",
+          "direction": {
+            "type": "text",
+            "text": "Pues ahí me morí.",
+            "annotations": [
+              {
+                "type": "speech_metadata",
+                "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Man, age 33. Warm mid-low male register, curious, thoughtful, restrained, a little textured. A very short wry retort with a rueful half smile. One second."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "Ana": {
+      "character_id": "WA-ANA-01",
+      "voice": {
+        "id": "es-419-assistant-6",
+        "type": "prebuilt",
+        "display_name": "Digital Assistant 6",
+        "language_code": "es-419",
+        "region_code": "419",
+        "accent": "Mexico Spanish",
+        "persona": "Companion & Peer / Digital Assistant (Parent)",
+        "context": "Conversational / Edu",
+        "gender": "female",
+        "pitch": "medium",
+        "description": "47-year-old Parent from Mexico. Speaks Mexican Spanish. Currently sitting next to you on an airplane. Tone is professional yet approachable."
+      },
+      "takes": [
+        {
+          "file": "voces/MX-A1_assistant-6.wav",
+          "sha256": "602f25332dd40481bd18dceee2a97d6d26d0d9a49540b76e93512fc49551cdd2",
+          "direction": {
+            "type": "text",
+            "text": "Sí.",
+            "annotations": [
+              {
+                "type": "speech_metadata",
+                "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Simple direct gentle confirmation. A tiny hint of a smile, 0.4 seconds."
+              }
+            ]
+          }
+        },
+        {
+          "file": "voces/MX-A2_assistant-6.wav",
+          "sha256": "a62147068827b8024a986c354985adea90586d7145257e7dade8dfef92e7b975",
+          "direction": {
+            "type": "text",
+            "text": "¿Y si en otro mundo te quedaste a bordo?",
+            "annotations": [
+              {
+                "type": "speech_metadata",
+                "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Invite him to imagine a possibility. One fluid question in a single breath. Two seconds."
+              }
+            ]
+          }
+        },
+        {
+          "file": "voces/MX-A3_assistant-6.wav",
+          "sha256": "835b62d738d80579561692a6a40b392ad991c184a0b061e76b5f200f507bfaa1",
+          "direction": {
+            "type": "text",
+            "text": "¿Y si en ese mundo la nave no explotó?",
+            "annotations": [
+              {
+                "type": "speech_metadata",
+                "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Challenge him gently with a hint of a smile. Stress no. One flowing question in 2.4 seconds."
+              }
+            ]
+          }
+        },
+        {
+          "file": "voces/MX-A4_assistant-6.wav",
+          "sha256": "f75c915df2f4e0da0750dc496b3c0c703769b2c16ef87cbc68b991fdb85d3139",
+          "direction": {
+            "type": "text",
+            "text": "¿Ves esas dos rendijas? Vamos a mandar un solo fotón.",
+            "annotations": [
+              {
+                "type": "speech_metadata",
+                "style": "Natural native Mexican Spanish, Mexico City. Realistic live action film acting. Speak at NORMAL conversational volume with a fully voiced, clear, resonant speaking tone. Address a friend across a table. No whispering, no announcing, no vocal fry. Mature woman speaking with calm conviction. Warm clear middle register, composed, gentle and matter of fact. Confidently invite him to look closer. Tiny beat between sentences. About 3.7 seconds."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
